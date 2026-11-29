@@ -174,7 +174,7 @@
   "sources": [
    "NANOBUO"
   ],
-  "programmes": 103
+  "programmes": 98
  },
  {
   "title": "29 | LA7 Cinema",
@@ -214,7 +214,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 30
+  "programmes": 31
  },
  {
   "title": "33 | Food Network",
@@ -289,12 +289,11 @@
  {
   "title": "41 | K2",
   "tvg_id": "K2.it",
-  "status": "EPG_OK",
+  "status": "ID_PRESENT_NO_PROGRAMMES",
   "sources": [
-   "IT1",
-   "NANOBUO"
+   "IT1"
   ],
-  "programmes": 127
+  "programmes": 0
  },
  {
   "title": "42 | Rai Gulp",
@@ -826,7 +825,37 @@
   "sources": [
    "DE1"
   ],
-  "programmes": 145
+  "programmes": 115
+ },
+ {
+  "title": "DE - HSE (shopping)",
+  "tvg_id": "HSE.de@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": [
+   "HSE.de"
+  ]
+ },
+ {
+  "title": "DE - HSE Extra (shopping)",
+  "tvg_id": "HSEExtra.de@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": [
+   "HSE.Extra.de"
+  ]
+ },
+ {
+  "title": "DE - HSE Trend (shopping)",
+  "tvg_id": "HSETrend.de@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "DE - QVC (shopping)",
+  "tvg_id": "QVC.de@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": [
+   "QVC.de"
+  ]
  },
  {
   "title": "DE - tagesschau24 (news)",
@@ -863,7 +892,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 76
+  "programmes": 69
  },
  {
   "title": "ES - Canal Sur Andalucía (regionale)",
@@ -872,7 +901,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 44
+  "programmes": 46
  },
  {
   "title": "ES - Clan (cartoni, RTVE)",
@@ -887,7 +916,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 58
+  "programmes": 52
  },
  {
   "title": "ES - CNN en Español (news)",
@@ -937,7 +966,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 32
+  "programmes": 31
  },
  {
   "title": "ES - La 2 (cultura, RTVE)",
@@ -955,7 +984,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 66
+  "programmes": 63
  },
  {
   "title": "ES - Real Madrid TV (sport)",
@@ -964,7 +993,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 33
+  "programmes": 32
  },
  {
   "title": "ES - Star TVE (fiction, RTVE)",
@@ -973,7 +1002,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 50
+  "programmes": 48
  },
  {
   "title": "ES - Telemadrid (regionale)",
@@ -990,7 +1019,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 33
+  "programmes": 35
  },
  {
   "title": "ES - TVE Internacional (generalista)",
@@ -1027,7 +1056,7 @@
   "sources": [
    "FR1"
   ],
-  "programmes": 388
+  "programmes": 391
  },
  {
   "title": "FR - France 5 (generalista, cultura)",
@@ -1036,7 +1065,7 @@
   "sources": [
    "FR1"
   ],
-  "programmes": 242
+  "programmes": 241
  },
  {
   "title": "FR - M6 (intrattenimento)",
@@ -1055,6 +1084,36 @@
  {
   "title": "IE - TG4 (generalista, irlandese)",
   "tvg_id": "TG4.ie@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "IT - Juwelo (shopping, gioielli)",
+  "tvg_id": "Juwelo.it@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "KR - CJ OnStyle (shopping)",
+  "tvg_id": "CJOnStyle.kr@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "KR - GS Shop (shopping)",
+  "tvg_id": "GSShop.kr@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "KR - Hyundai Home Shopping (shopping)",
+  "tvg_id": "HyundaiHomeShopping.kr@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "KR - Lotte Home Shopping (shopping)",
+  "tvg_id": "LotteHomeShopping.kr@SD",
   "status": "ID_NOT_FOUND",
   "suggestions": []
  },
@@ -1087,7 +1146,7 @@
   "sources": [
    "PE1"
   ],
-  "programmes": 66
+  "programmes": 67
  },
  {
   "title": "PE - Panamericana TV (generalista)",
@@ -1096,7 +1155,7 @@
   "sources": [
    "PE1"
   ],
-  "programmes": 75
+  "programmes": 74
  },
  {
   "title": "UK - BBC Earth (documentari)",
@@ -1239,6 +1298,12 @@
  {
   "title": "US - Dry Bar Comedy (stand-up)",
   "tvg_id": "USAJ30000039U",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "US - Hallmark Movies & More (film)",
+  "tvg_id": "HallmarkMoviesMore.us",
   "status": "ID_NOT_FOUND",
   "suggestions": []
  },
