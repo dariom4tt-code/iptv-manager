@@ -28,6 +28,8 @@
     "Spagna",
     "Francia",
     "Irlanda",
+    "Italia (altri)",
+    "Corea del Sud",
     "Malta",
     "Messico",
     "Perù",
@@ -1400,6 +1402,135 @@
    "group": "Stati Uniti",
    "hold": true,
    "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "QVC.de@SD"
+   ],
+   "name": "DE - QVC (shopping)",
+   "group": "Germania",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "HSE.de@SD"
+   ],
+   "name": "DE - HSE (shopping)",
+   "group": "Germania",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "HSEExtra.de@SD"
+   ],
+   "name": "DE - HSE Extra (shopping)",
+   "group": "Germania",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "HSETrend.de@SD"
+   ],
+   "name": "DE - HSE Trend (shopping)",
+   "group": "Germania",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "123tv.de@SD"
+   ],
+   "name": "DE - 1-2-3.tv (shopping)",
+   "group": "Germania",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "CJOnStyle.kr@SD"
+   ],
+   "name": "KR - CJ OnStyle (shopping)",
+   "group": "Corea del Sud",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "LotteHomeShopping.kr@SD"
+   ],
+   "name": "KR - Lotte Home Shopping (shopping)",
+   "group": "Corea del Sud",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "GSShop.kr@SD"
+   ],
+   "name": "KR - GS Shop (shopping)",
+   "group": "Corea del Sud",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "HyundaiHomeShopping.kr@SD"
+   ],
+   "name": "KR - Hyundai Home Shopping (shopping)",
+   "group": "Corea del Sud",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "CasaItalia53.it@SD"
+   ],
+   "name": "IT - Casa Italia 53 (shopping)",
+   "group": "Italia (altri)",
+   "hold": true,
+   "priority": false
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "Juwelo.it@SD"
+   ],
+   "name": "IT - Juwelo (shopping, gioielli)",
+   "group": "Italia (altri)",
+   "hold": true,
+   "priority": false
+  },
+  {
+   "type": "streams",
+   "source": "freetv",
+   "title_equals": "Donna Shopping Tv",
+   "name": "IT - Donna Shopping TV (shopping)",
+   "group": "Italia (altri)",
+   "hold": true
   }
  ]
 }

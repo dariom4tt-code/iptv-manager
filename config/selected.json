@@ -334,5 +334,53 @@
  "US - Dry Bar Comedy (stand-up)": {
   "url": "https://jmp2.uk/stvp-USAJ30000039U",
   "alternatives": 0
+ },
+ "DE - QVC (shopping)": {
+  "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8",
+  "alternatives": 1
+ },
+ "DE - HSE (shopping)": {
+  "url": "https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8",
+  "alternatives": 1
+ },
+ "DE - HSE Extra (shopping)": {
+  "url": "https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8",
+  "alternatives": 1
+ },
+ "DE - HSE Trend (shopping)": {
+  "url": "https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8",
+  "alternatives": 1
+ },
+ "DE - 1-2-3.tv (shopping)": {
+  "url": "https://123tv-mx1.flex-cdn.net/index.m3u8",
+  "alternatives": 1
+ },
+ "KR - CJ OnStyle (shopping)": {
+  "url": "https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8",
+  "alternatives": 1
+ },
+ "KR - Lotte Home Shopping (shopping)": {
+  "url": "https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8",
+  "alternatives": 1
+ },
+ "KR - GS Shop (shopping)": {
+  "url": "https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8",
+  "alternatives": 2
+ },
+ "KR - Hyundai Home Shopping (shopping)": {
+  "url": "https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8",
+  "alternatives": 1
+ },
+ "IT - Casa Italia 53 (shopping)": {
+  "url": "https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8",
+  "alternatives": 1
+ },
+ "IT - Juwelo (shopping, gioielli)": {
+  "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/7841/7841_264_live.m3u8",
+  "alternatives": 1
+ },
+ "IT - Donna Shopping TV (shopping)": {
+  "url": "https://5f22d76e220e1.streamlock.net/fascinotv/fascinotv/playlist.m3u8",
+  "alternatives": 0
  }
 }

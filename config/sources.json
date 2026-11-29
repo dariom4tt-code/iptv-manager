@@ -182,6 +182,26 @@
       "kind": "streams",
       "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_us.m3u",
       "note": "Samsung TV Plus via jmp2.uk/stvp-"
+    },
+    {
+      "id": "iptvorg-it",
+      "kind": "streams",
+      "url": "https://iptv-org.github.io/iptv/countries/it.m3u"
+    },
+    {
+      "id": "iptvorg-kr",
+      "kind": "streams",
+      "url": "https://iptv-org.github.io/iptv/countries/kr.m3u"
+    },
+    {
+      "id": "iptvorg-shop",
+      "kind": "streams",
+      "url": "https://iptv-org.github.io/iptv/categories/shop.m3u"
+    },
+    {
+      "id": "freetv",
+      "kind": "streams",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
     }
   ]
 }
