@@ -26,10 +26,8 @@
   "UK - BBC One (generalista)",
   "UK - BBC Two (generalista)",
   "UK - Channel 4 (generalista)",
-  "US - Baywatch (serie)",
   "US - Mythbusters (documentari)",
   "US - Hell's Kitchen (reality cucina)",
-  "US - Cops (reality)",
   "US - Tastemade (cucina e viaggi)",
   "UK - Top Gear (motori)",
   "US - beIN SPORTS XTRA (sport)",
@@ -174,10 +172,8 @@
   "UK - BBC One (generalista)",
   "UK - BBC Two (generalista)",
   "UK - Channel 4 (generalista)",
-  "US - Baywatch (serie)",
   "US - Mythbusters (documentari)",
   "US - Hell's Kitchen (reality cucina)",
-  "US - Cops (reality)",
   "US - Tastemade (cucina e viaggi)",
   "UK - Top Gear (motori)",
   "US - Hallmark Movies & More (film)",
@@ -255,10 +251,17 @@
   "IT - Donna Shopping TV (shopping)"
  ],
  "not_found": [
+  "US - Baywatch (serie): nessun candidato valido in iptvorg-all",
+  "US - Cops (reality): nessun candidato valido in iptvorg-all",
   "SN - Inuyasha: non nel redirector"
  ],
  "proposed_removal": [],
- "excluded": [],
+ "excluded": [
+  "US - Baywatch (serie): https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8... (Pluto (audio non funziona sul Samsung))",
+  "US - Baywatch (serie): https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8... (Pluto (audio non funziona sul Samsung))",
+  "US - Cops (reality): https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8... (Pluto (audio non funziona sul Samsung))",
+  "US - Cops (reality): https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8... (Pluto (audio non funziona sul Samsung))"
+ ],
  "selected": {
   "ES - 24 Horas (news, RTVE)": {
    "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
@@ -273,7 +276,7 @@
    "alternatives": 2
   },
   "ES - Euronews Español (news)": {
-   "url": "https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8",
+   "url": "https://iptv.bitred.cl/euronews/index.m3u8",
    "alternatives": 1
   },
   "ES - CNN en Español (news)": {
@@ -340,20 +343,12 @@
    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8",
    "alternatives": 1
   },
-  "US - Baywatch (serie)": {
-   "url": "https://amg00145-fremantlemedian-baywatch-samsungau-gtsd6.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungau/playlist.m3u8",
-   "alternatives": 1
-  },
   "US - Mythbusters (documentari)": {
    "url": "https://d2bog959vw5xq.cloudfront.net/playlist/amg00627-banijayfast-mythbusters-samsungau/playlist.m3u8",
    "alternatives": 1
   },
   "US - Hell's Kitchen (reality cucina)": {
    "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
-   "alternatives": 1
-  },
-  "US - Cops (reality)": {
-   "url": "https://langleyproductions-cops-2-eu.rakuten.wurl.tv/playlist.m3u8",
    "alternatives": 1
   },
   "US - Tastemade (cucina e viaggi)": {
@@ -794,7 +789,7 @@
   "ES - 24 Horas (news, RTVE)": "RESTRICTED",
   "ES - DW Español (news)": "STREAM_OK",
   "ES - France 24 Español (news)": "STREAM_OK",
-  "ES - Euronews Español (news)": "UNREACHABLE",
+  "ES - Euronews Español (news)": "STREAM_OK",
   "ES - CNN en Español (news)": "STREAM_OK",
   "ES - Estrella TV (intrattenimento)": "STREAM_OK",
   "ES - beIN SPORTS XTRA (sport)": "STREAM_OK",
@@ -814,10 +809,8 @@
   "UK - BBC One (generalista)": "STREAM_OK",
   "UK - BBC Two (generalista)": "STREAM_OK",
   "UK - Channel 4 (generalista)": "STREAM_OK",
-  "US - Baywatch (serie)": "UNREACHABLE",
   "US - Mythbusters (documentari)": "REACHABLE_ONLY",
   "US - Hell's Kitchen (reality cucina)": "STREAM_OK",
-  "US - Cops (reality)": "UNREACHABLE",
   "US - Tastemade (cucina e viaggi)": "REACHABLE_ONLY",
   "UK - Top Gear (motori)": "REACHABLE_ONLY",
   "US - Hallmark Movies & More (film)": "REACHABLE_ONLY",
@@ -826,7 +819,7 @@
   "US - Tennis Channel (sport)": "REACHABLE_ONLY",
   "UK - Teletubbies (cartoni)": "REACHABLE_ONLY",
   "US - MeTV Toons (cartoni classici)": "STREAM_OK",
-  "CA - Love Nature (documentari)": "STREAM_OK",
+  "CA - Love Nature (documentari)": "UNREACHABLE",
   "US - Docurama (documentari)": "UNREACHABLE",
   "UK - History Hit (documentari)": "STREAM_OK",
   "US - QVC (shopping)": "STREAM_OK",
@@ -872,7 +865,7 @@
   "AR - Canal 26 (news)": "STREAM_OK",
   "AR - TyC Sports (sport)": "REACHABLE_ONLY",
   "CL - La Red (generalista)": "STREAM_OK",
-  "CL - Bío Bío TV (news)": "STREAM_OK",
+  "CL - Bío Bío TV (news)": "REACHABLE_ONLY",
   "US - NBC San Francisco KNTV (network)": "STREAM_OK",
   "US - NBC Chicago WMAQ (network)": "STREAM_OK",
   "US - NBC Dallas KXAS (network)": "STREAM_OK",
@@ -918,7 +911,7 @@
   "ES - ETB 2 (regionale)": "REACHABLE_ONLY",
   "ES - TVG Galicia (regionale)": "STREAM_OK",
   "ES - TRECE (generalista)": "STREAM_OK",
-  "ES - Real Madrid TV (sport)": "STREAM_OK",
+  "ES - Real Madrid TV (sport)": "REACHABLE_ONLY",
   "ES - Star TVE (fiction, RTVE)": "STREAM_OK",
   "ES - La 1 alt. (generalista, RTVE)": "REACHABLE_ONLY",
   "ES - La 2 alt. (cultura, RTVE)": "STREAM_OK",

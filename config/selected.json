@@ -12,7 +12,7 @@
   "alternatives": 2
  },
  "ES - Euronews Español (news)": {
-  "url": "https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8",
+  "url": "https://iptv.bitred.cl/euronews/index.m3u8",
   "alternatives": 1
  },
  "ES - CNN en Español (news)": {
@@ -79,20 +79,12 @@
   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8",
   "alternatives": 1
  },
- "US - Baywatch (serie)": {
-  "url": "https://amg00145-fremantlemedian-baywatch-samsungau-gtsd6.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungau/playlist.m3u8",
-  "alternatives": 1
- },
  "US - Mythbusters (documentari)": {
   "url": "https://d2bog959vw5xq.cloudfront.net/playlist/amg00627-banijayfast-mythbusters-samsungau/playlist.m3u8",
   "alternatives": 1
  },
  "US - Hell's Kitchen (reality cucina)": {
   "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
-  "alternatives": 1
- },
- "US - Cops (reality)": {
-  "url": "https://langleyproductions-cops-2-eu.rakuten.wurl.tv/playlist.m3u8",
   "alternatives": 1
  },
  "US - Tastemade (cucina e viaggi)": {
