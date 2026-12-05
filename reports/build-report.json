@@ -73,7 +73,6 @@
   "MX - Azteca Uno +1 (generalista)",
   "AR - Canal 26 (news)",
   "AR - TyC Sports (sport)",
-  "CL - La Red (generalista)",
   "CL - Bío Bío TV (news)",
   "US - NBC San Francisco KNTV (network)",
   "US - NBC Chicago WMAQ (network)",
@@ -198,7 +197,6 @@
   "MX - Azteca Uno +1 (generalista)",
   "AR - Canal 26 (news)",
   "AR - TyC Sports (sport)",
-  "CL - La Red (generalista)",
   "CL - Bío Bío TV (news)",
   "US - NBC San Francisco KNTV (network)",
   "US - NBC Chicago WMAQ (network)",
@@ -253,6 +251,7 @@
  "not_found": [
   "US - Baywatch (serie): nessun candidato valido in iptvorg-all",
   "US - Cops (reality): nessun candidato valido in iptvorg-all",
+  "CL - La Red (generalista): nessun candidato valido in iptvorg-all",
   "SN - Inuyasha: non nel redirector"
  ],
  "proposed_removal": [],
@@ -260,7 +259,9 @@
   "US - Baywatch (serie): https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8... (Pluto (audio non funziona sul Samsung))",
   "US - Baywatch (serie): https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8... (Pluto (audio non funziona sul Samsung))",
   "US - Cops (reality): https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8... (Pluto (audio non funziona sul Samsung))",
-  "US - Cops (reality): https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8... (Pluto (audio non funziona sul Samsung))"
+  "US - Cops (reality): https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8... (Pluto (audio non funziona sul Samsung))",
+  "CL - La Red (generalista): http://186.33.57.100:8000/play/a2sz/index.m3u8... (non https)",
+  "CL - La Red (generalista): http://186.33.57.100:8000/play/a2sz/index.m3u8... (non https)"
  ],
  "selected": {
   "ES - 24 Horas (news, RTVE)": {
@@ -438,10 +439,6 @@
   "AR - TyC Sports (sport)": {
    "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
    "alternatives": 2
-  },
-  "CL - La Red (generalista)": {
-   "url": "https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8",
-   "alternatives": 1
   },
   "CL - Bío Bío TV (news)": {
    "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8",
@@ -864,7 +861,6 @@
   "MX - Azteca Uno +1 (generalista)": "STREAM_OK",
   "AR - Canal 26 (news)": "STREAM_OK",
   "AR - TyC Sports (sport)": "REACHABLE_ONLY",
-  "CL - La Red (generalista)": "STREAM_OK",
   "CL - Bío Bío TV (news)": "REACHABLE_ONLY",
   "US - NBC San Francisco KNTV (network)": "STREAM_OK",
   "US - NBC Chicago WMAQ (network)": "STREAM_OK",
@@ -887,7 +883,7 @@
   "SN - Inazuma Eleven": "STREAM_OK",
   "SN - Yu-Gi-Oh!": "REACHABLE_ONLY",
   "SN - Elisa di Rivombrosa": "REACHABLE_ONLY",
-  "SN - Hercules": "REACHABLE_ONLY",
+  "SN - Hercules": "STREAM_OK",
   "SN - Xena": "REACHABLE_ONLY",
   "SN - Quantum Leap": "REACHABLE_ONLY",
   "SN - Storie Criminali": "REACHABLE_ONLY",
@@ -900,10 +896,10 @@
   "SN - Waterbear": "REACHABLE_ONLY",
   "SN - Failarmy": "STREAM_OK",
   "SN - People Are Awesome": "STREAM_OK",
-  "SN - Hot Ones": "REACHABLE_ONLY",
+  "SN - Hot Ones": "STREAM_OK",
   "SN - The Pet Collective": "STREAM_OK",
   "SN - Smile": "STREAM_OK",
-  "SN - Filmrise Sci-Fi": "REACHABLE_ONLY",
+  "SN - Filmrise Sci-Fi": "STREAM_OK",
   "ES - Canal Sur Andalucía (regionale)": "STREAM_OK",
   "ES - Telemadrid (regionale)": "STREAM_OK",
   "ES - CMM Castilla-La Mancha (regionale)": "UNREACHABLE",
