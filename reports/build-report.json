@@ -114,7 +114,6 @@
   "SN - Filmrise Sci-Fi",
   "ES - Canal Sur Andalucía (regionale)",
   "ES - Telemadrid (regionale)",
-  "ES - CMM Castilla-La Mancha (regionale)",
   "ES - Canal Extremadura (regionale)",
   "ES - ETB 2 (regionale)",
   "ES - TVG Galicia (regionale)",
@@ -211,7 +210,6 @@
   "CH - TeleTicino (regionale, italiano)",
   "ES - Canal Sur Andalucía (regionale)",
   "ES - Telemadrid (regionale)",
-  "ES - CMM Castilla-La Mancha (regionale)",
   "ES - Canal Extremadura (regionale)",
   "ES - ETB 2 (regionale)",
   "ES - TVG Galicia (regionale)",
@@ -252,7 +250,8 @@
   "US - Baywatch (serie): nessun candidato valido in iptvorg-all",
   "US - Cops (reality): nessun candidato valido in iptvorg-all",
   "CL - La Red (generalista): nessun candidato valido in iptvorg-all",
-  "SN - Inuyasha: non nel redirector"
+  "SN - Inuyasha: non nel redirector",
+  "ES - CMM Castilla-La Mancha (regionale): nessun candidato valido in tdt"
  ],
  "proposed_removal": [],
  "excluded": [
@@ -496,10 +495,6 @@
    "url": "https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8",
    "alternatives": 1
   },
-  "ES - CMM Castilla-La Mancha (regionale)": {
-   "url": "https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/a.m3u8",
-   "alternatives": 0
-  },
   "ES - Canal Extremadura (regionale)": {
    "url": "https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8",
    "alternatives": 0
@@ -739,7 +734,7 @@
   "04 | Rete 4": "RESTRICTED",
   "05 | Canale 5": "RESTRICTED",
   "06 | Italia 1": "RESTRICTED",
-  "07 | LA7": "STREAM_OK",
+  "07 | LA7": "REACHABLE_ONLY",
   "08 | TV8": "RESTRICTED",
   "09 | NOVE": "STREAM_OK",
   "10 | Canale 21": "STREAM_OK",
@@ -861,7 +856,7 @@
   "MX - Azteca Uno +1 (generalista)": "STREAM_OK",
   "AR - Canal 26 (news)": "STREAM_OK",
   "AR - TyC Sports (sport)": "REACHABLE_ONLY",
-  "CL - Bío Bío TV (news)": "STREAM_OK",
+  "CL - Bío Bío TV (news)": "REACHABLE_ONLY",
   "US - NBC San Francisco KNTV (network)": "STREAM_OK",
   "US - NBC Chicago WMAQ (network)": "STREAM_OK",
   "US - NBC Dallas KXAS (network)": "STREAM_OK",
@@ -885,7 +880,7 @@
   "SN - Elisa di Rivombrosa": "REACHABLE_ONLY",
   "SN - Hercules": "REACHABLE_ONLY",
   "SN - Xena": "REACHABLE_ONLY",
-  "SN - Quantum Leap": "REACHABLE_ONLY",
+  "SN - Quantum Leap": "STREAM_OK",
   "SN - Storie Criminali": "REACHABLE_ONLY",
   "SN - Soap Latino": "STREAM_OK",
   "SN - Soap Turco": "STREAM_OK",
@@ -896,13 +891,12 @@
   "SN - Waterbear": "REACHABLE_ONLY",
   "SN - Failarmy": "STREAM_OK",
   "SN - People Are Awesome": "STREAM_OK",
-  "SN - Hot Ones": "REACHABLE_ONLY",
+  "SN - Hot Ones": "STREAM_OK",
   "SN - The Pet Collective": "STREAM_OK",
   "SN - Smile": "STREAM_OK",
   "SN - Filmrise Sci-Fi": "REACHABLE_ONLY",
   "ES - Canal Sur Andalucía (regionale)": "STREAM_OK",
   "ES - Telemadrid (regionale)": "STREAM_OK",
-  "ES - CMM Castilla-La Mancha (regionale)": "UNREACHABLE",
   "ES - Canal Extremadura (regionale)": "STREAM_OK",
   "ES - ETB 2 (regionale)": "REACHABLE_ONLY",
   "ES - TVG Galicia (regionale)": "STREAM_OK",
