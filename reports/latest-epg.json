@@ -7,7 +7,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 117
+  "programmes": 116
  },
  {
   "title": "02 | Rai 2",
@@ -17,7 +17,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 130
+  "programmes": 135
  },
  {
   "title": "03 | Rai 3",
@@ -27,7 +27,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 137
+  "programmes": 144
  },
  {
   "title": "04 | Rete 4",
@@ -37,7 +37,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 86
+  "programmes": 87
  },
  {
   "title": "05 | Canale 5",
@@ -47,7 +47,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 122
+  "programmes": 123
  },
  {
   "title": "06 | Italia 1",
@@ -57,7 +57,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 129
+  "programmes": 127
  },
  {
   "title": "07 | LA7",
@@ -67,7 +67,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 130
+  "programmes": 131
  },
  {
   "title": "08 | TV8",
@@ -77,7 +77,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 102
+  "programmes": 108
  },
  {
   "title": "09 | NOVE",
@@ -87,7 +87,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 97
+  "programmes": 103
  },
  {
   "title": "10 | Canale 21",
@@ -105,7 +105,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 102
+  "programmes": 111
  },
  {
   "title": "21 | Rai 4",
@@ -115,7 +115,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 104
+  "programmes": 105
  },
  {
   "title": "22 | Iris",
@@ -125,7 +125,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 43
+  "programmes": 48
  },
  {
   "title": "23 | Rai 5",
@@ -135,7 +135,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 116
+  "programmes": 112
  },
  {
   "title": "24 | Rai Movie",
@@ -145,7 +145,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 54
+  "programmes": 53
  },
  {
   "title": "25 | Rai Premium",
@@ -155,7 +155,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 85
+  "programmes": 88
  },
  {
   "title": "27 | 27 Twentyseven",
@@ -165,7 +165,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 93
+  "programmes": 104
  },
  {
   "title": "28 | TV2000",
@@ -174,7 +174,7 @@
   "sources": [
    "NANOBUO"
   ],
-  "programmes": 250
+  "programmes": 210
  },
  {
   "title": "29 | LA7 Cinema",
@@ -184,7 +184,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 64
+  "programmes": 69
  },
  {
   "title": "30 | La 5",
@@ -194,7 +194,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 91
+  "programmes": 101
  },
  {
   "title": "31 | Real Time",
@@ -204,7 +204,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 90
+  "programmes": 92
  },
  {
   "title": "32 | QVC",
@@ -244,7 +244,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 108
+  "programmes": 105
  },
  {
   "title": "36 | RTL 102.5",
@@ -254,7 +254,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 39
+  "programmes": 40
  },
  {
   "title": "38 | Giallo",
@@ -264,7 +264,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 77
+  "programmes": 75
  },
  {
   "title": "39 | Top Crime",
@@ -274,7 +274,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 108
+  "programmes": 109
  },
  {
   "title": "40 | Boing",
@@ -284,7 +284,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 380
+  "programmes": 386
  },
  {
   "title": "41 | K2",
@@ -303,7 +303,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 377
+  "programmes": 380
  },
  {
   "title": "43 | Rai Yoyo",
@@ -313,7 +313,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 664
+  "programmes": 671
  },
  {
   "title": "46 | Cartoonito",
@@ -323,7 +323,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 490
+  "programmes": 466
  },
  {
   "title": "47 | Super!",
@@ -333,7 +333,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 225
+  "programmes": 223
  },
  {
   "title": "48 | Rai News 24",
@@ -343,7 +343,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 278
+  "programmes": 282
  },
  {
   "title": "49 | Italia 2",
@@ -353,7 +353,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 192
+  "programmes": 186
  },
  {
   "title": "50 | Sky TG24",
@@ -363,7 +363,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 250
+  "programmes": 253
  },
  {
   "title": "51 | TGCOM24",
@@ -373,7 +373,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 171
+  "programmes": 183
  },
  {
   "title": "52 | DMAX",
@@ -383,7 +383,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 94
+  "programmes": 86
  },
  {
   "title": "54 | Rai Storia",
@@ -393,7 +393,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 153
+  "programmes": 156
  },
  {
   "title": "55 | Mediaset Extra",
@@ -423,7 +423,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 71
+  "programmes": 70
  },
  {
   "title": "60 | Sportitalia",
@@ -433,7 +433,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 120
+  "programmes": 115
  },
  {
   "title": "64 | SuperTennis",
@@ -443,7 +443,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 15
+  "programmes": 49
  },
  {
   "title": "69 | Deejay TV",
@@ -453,7 +453,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 43
+  "programmes": 47
  },
  {
   "title": "70 | Radio Italia TV",
@@ -785,12 +785,6 @@
   ]
  },
  {
-  "title": "CL - Bío Bío TV (news)",
-  "tvg_id": "BioBioTV.cl@SD",
-  "status": "ID_NOT_FOUND",
-  "suggestions": []
- },
- {
   "title": "CO - Noticias RCN (news)",
   "tvg_id": "",
   "status": "NO_TVG_ID"
@@ -807,7 +801,7 @@
   "sources": [
    "DE1"
   ],
-  "programmes": 110
+  "programmes": 113
  },
  {
   "title": "DE - HSE (shopping)",
@@ -874,7 +868,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 75
+  "programmes": 63
  },
  {
   "title": "ES - Canal Sur Andalucía (regionale)",
@@ -883,7 +877,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 44
+  "programmes": 34
  },
  {
   "title": "ES - Clan (cartoni, RTVE)",
@@ -936,7 +930,7 @@
   "sources": [
    "ES1"
   ],
-  "programmes": 75
+  "programmes": 73
  },
  {
   "title": "ES - La 1 alt. (generalista, RTVE)",
@@ -945,7 +939,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 37
+  "programmes": 34
  },
  {
   "title": "ES - La 2 (cultura, RTVE)",
@@ -954,7 +948,7 @@
   "sources": [
    "ES1"
   ],
-  "programmes": 124
+  "programmes": 91
  },
  {
   "title": "ES - La 2 alt. (cultura, RTVE)",
@@ -963,7 +957,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 67
+  "programmes": 60
  },
  {
   "title": "ES - Real Madrid TV (sport)",
@@ -972,7 +966,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 30
+  "programmes": 33
  },
  {
   "title": "ES - Star TVE (fiction, RTVE)",
@@ -981,7 +975,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 56
+  "programmes": 60
  },
  {
   "title": "ES - Telemadrid (regionale)",
@@ -998,7 +992,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 35
+  "programmes": 34
  },
  {
   "title": "ES - TVE Internacional (generalista)",
@@ -1016,7 +1010,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 56
+  "programmes": 54
  },
  {
   "title": "FR - France 2 (generalista)",
@@ -1035,7 +1029,7 @@
   "sources": [
    "FR1"
   ],
-  "programmes": 388
+  "programmes": 390
  },
  {
   "title": "FR - France 5 (generalista, cultura)",
@@ -1044,7 +1038,7 @@
   "sources": [
    "FR1"
   ],
-  "programmes": 236
+  "programmes": 249
  },
  {
   "title": "FR - M6 (intrattenimento)",
@@ -1125,7 +1119,7 @@
   "sources": [
    "PE1"
   ],
-  "programmes": 74
+  "programmes": 77
  },
  {
   "title": "PE - Panamericana TV (generalista)",
@@ -1161,7 +1155,7 @@
   "sources": [
    "UK1"
   ],
-  "programmes": 199
+  "programmes": 207
  },
  {
   "title": "UK - BBC One (generalista)",
@@ -1190,7 +1184,7 @@
   "sources": [
    "UK1"
   ],
-  "programmes": 128
+  "programmes": 129
  },
  {
   "title": "UK - History Hit (documentari)",
@@ -1220,7 +1214,7 @@
   "sources": [
    "US2"
   ],
-  "programmes": 147
+  "programmes": 159
  },
  {
   "title": "US - ABC San Diego KGTV (network)",
@@ -1247,7 +1241,7 @@
   "sources": [
    "US2"
   ],
-  "programmes": 81
+  "programmes": 70
  },
  {
   "title": "US - Bon Appétit (cucina)",
@@ -1304,11 +1298,6 @@
   ]
  },
  {
-  "title": "US - Miami TV Fashion (moda)",
-  "tvg_id": "",
-  "status": "NO_TVG_ID"
- },
- {
   "title": "US - NBC Chicago WMAQ (network)",
   "tvg_id": "NBC.us@WMAQTV",
   "status": "ID_NOT_FOUND",
@@ -1339,7 +1328,7 @@
   "sources": [
    "US2"
   ],
-  "programmes": 68
+  "programmes": 74
  },
  {
   "title": "US - Stories by AMC (serie)",
