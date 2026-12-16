@@ -733,7 +733,7 @@
   "04 | Rete 4": "RESTRICTED",
   "05 | Canale 5": "RESTRICTED",
   "06 | Italia 1": "RESTRICTED",
-  "07 | LA7": "STREAM_OK",
+  "07 | LA7": "REACHABLE_ONLY",
   "08 | TV8": "RESTRICTED",
   "09 | NOVE": "STREAM_OK",
   "10 | Canale 21": "STREAM_OK",
@@ -820,7 +820,7 @@
   "FR - TF1 (generalista)": "STREAM_OK",
   "FR - France 2 (generalista)": "STREAM_OK",
   "FR - M6 (intrattenimento)": "STREAM_OK",
-  "FR - France 24 Français (news)": "UNREACHABLE",
+  "FR - France 24 Français (news)": "STREAM_OK",
   "FR - RTS Info (news)": "RESTRICTED",
   "DE - Das Erste (generalista)": "STREAM_OK",
   "DE - ZDF (generalista)": "STREAM_OK",
@@ -907,7 +907,7 @@
   "PE - Exitosa Noticias (news)": "STREAM_OK",
   "CO - Noticias RCN (news)": "REACHABLE_ONLY",
   "CO - Señal Colombia (cultura)": "STREAM_OK",
-  "US - Miami TV Fashion (moda)": "UNREACHABLE",
+  "US - Miami TV Fashion (moda)": "STREAM_OK",
   "US - BUZZR (game show)": "STREAM_OK",
   "US - Bon Appétit (cucina)": "STREAM_OK",
   "US - Deal or No Deal (game show)": "REACHABLE_ONLY",
@@ -937,6 +937,7 @@
   "tvg-id vuoto (nessuna EPG): MX - Canal 6 Multimedios (intrattenimento)",
   "tvg-id vuoto (nessuna EPG): PE - Exitosa Noticias (news)",
   "tvg-id vuoto (nessuna EPG): US - BUZZR (game show)",
+  "tvg-id vuoto (nessuna EPG): US - Miami TV Fashion (moda)",
   "URL duplicato: US - Tastemade (cucina e viaggi) = US - Tastemade (cucina e viaggi)"
  ]
 }
