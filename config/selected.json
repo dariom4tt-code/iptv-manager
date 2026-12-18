@@ -111,10 +111,6 @@
   "url": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8",
   "alternatives": 3
  },
- "CA - Love Nature (documentari)": {
-  "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
-  "alternatives": 2
- },
  "US - Docurama (documentari)": {
   "url": "https://docurama-plex-ingest.cinedigm.com/playlist.m3u8",
   "alternatives": 2
