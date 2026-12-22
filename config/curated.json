@@ -28,7 +28,8 @@
     "Spagna",
     "Francia",
     "Irlanda",
-    "Italia (altri)",
+    "Italia (regionali)",
+    "Giappone",
     "Corea del Sud",
     "Malta",
     "Messico",
@@ -1476,6 +1477,182 @@
    "title_equals": "Azteca Internacional",
    "name": "MX - Azteca Internacional (generalista)",
    "group": "Messico",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "QVCBeauty.uk@SD"
+   ],
+   "name": "UK - QVC Beauty (shopping)",
+   "group": "Regno Unito",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "QVCExtra.uk@SD"
+   ],
+   "name": "UK - QVC Extra (shopping)",
+   "group": "Regno Unito",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "QVCStyle.uk@SD"
+   ],
+   "name": "UK - QVC Style (shopping)",
+   "group": "Regno Unito",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "TJC.uk@SD"
+   ],
+   "name": "UK - TJC (shopping, gioielli)",
+   "group": "Regno Unito",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "QVC2.us@SD"
+   ],
+   "name": "US - QVC 2 (shopping)",
+   "group": "Stati Uniti",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "QVC3.us@SD"
+   ],
+   "name": "US - QVC 3 (shopping)",
+   "group": "Stati Uniti",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "HSN2.us@SD"
+   ],
+   "name": "US - HSN 2 (shopping)",
+   "group": "Stati Uniti",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "GemShoppingNetwork.us@SD"
+   ],
+   "name": "US - Gem Shopping Network (shopping, gioielli)",
+   "group": "Stati Uniti",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "ShopLC.us@SD"
+   ],
+   "name": "US - Shop LC (shopping)",
+   "group": "Stati Uniti",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "FashionFinds.us@SD"
+   ],
+   "name": "US - Fashion Finds (shopping, moda)",
+   "group": "Stati Uniti",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "QVC.jp@SD"
+   ],
+   "name": "JP - QVC Japan (shopping)",
+   "group": "Giappone",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "LaCTV.it@SD"
+   ],
+   "name": "IT - LaC TV (regionale Calabria)",
+   "group": "Italia (regionali)",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "Telefriuli.it@SD"
+   ],
+   "name": "IT - Telefriuli (regionale Friuli)",
+   "group": "Italia (regionali)",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "TelecityLombardia.it@SD"
+   ],
+   "name": "IT - Telecity Lombardia (regionale)",
+   "group": "Italia (regionali)",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "KissKissNapoliTV.it@SD"
+   ],
+   "name": "IT - Kiss Kiss Napoli TV (regionale Campania)",
+   "group": "Italia (regionali)",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "TVPrato.it@SD"
+   ],
+   "name": "IT - TV Prato (regionale Toscana)",
+   "group": "Italia (regionali)",
    "hold": true,
    "priority": true
   }

@@ -362,5 +362,65 @@
  "MX - Azteca Internacional (generalista)": {
   "url": "https://jmp2.uk/stvp-ESBD1300004IG",
   "alternatives": 0
+ },
+ "UK - QVC Beauty (shopping)": {
+  "url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qby/master.m3u8",
+  "alternatives": 2
+ },
+ "UK - QVC Extra (shopping)": {
+  "url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qex/master.m3u8",
+  "alternatives": 2
+ },
+ "UK - QVC Style (shopping)": {
+  "url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qst/master.m3u8",
+  "alternatives": 2
+ },
+ "UK - TJC (shopping, gioielli)": {
+  "url": "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8",
+  "alternatives": 2
+ },
+ "US - QVC 2 (shopping)": {
+  "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8",
+  "alternatives": 2
+ },
+ "US - QVC 3 (shopping)": {
+  "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8",
+  "alternatives": 2
+ },
+ "US - HSN 2 (shopping)": {
+  "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8",
+  "alternatives": 2
+ },
+ "US - Gem Shopping Network (shopping, gioielli)": {
+  "url": "https://amg01460-gemshoppingnetw-gem-ono-x662c.amagi.tv/playlist.m3u8",
+  "alternatives": 2
+ },
+ "US - Fashion Finds (shopping, moda)": {
+  "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8",
+  "alternatives": 2
+ },
+ "JP - QVC Japan (shopping)": {
+  "url": "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8",
+  "alternatives": 0
+ },
+ "IT - LaC TV (regionale Calabria)": {
+  "url": "https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8",
+  "alternatives": 0
+ },
+ "IT - Telefriuli (regionale Friuli)": {
+  "url": "https://5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8",
+  "alternatives": 0
+ },
+ "IT - Telecity Lombardia (regionale)": {
+  "url": "https://64b16f23efbee.streamlock.net/telecitylombardia/telecitylombardia/playlist.m3u8",
+  "alternatives": 0
+ },
+ "IT - Kiss Kiss Napoli TV (regionale Campania)": {
+  "url": "https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8",
+  "alternatives": 0
+ },
+ "IT - TV Prato (regionale Toscana)": {
+  "url": "https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8",
+  "alternatives": 0
  }
 }
