@@ -1029,6 +1029,42 @@
   "suggestions": []
  },
  {
+  "title": "IT - Kiss Kiss Napoli TV (regionale Campania)",
+  "tvg_id": "KissKissNapoliTV.it@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "IT - LaC TV (regionale Calabria)",
+  "tvg_id": "LaCTV.it@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "IT - Telecity Lombardia (regionale)",
+  "tvg_id": "TelecityLombardia.it@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "IT - Telefriuli (regionale Friuli)",
+  "tvg_id": "Telefriuli.it@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "IT - TV Prato (regionale Toscana)",
+  "tvg_id": "TVPrato.it@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "JP - QVC Japan (shopping)",
+  "tvg_id": "QVC.jp@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
   "title": "KR - CJ OnStyle (shopping)",
   "tvg_id": "CJOnStyle.kr@SD",
   "status": "ID_NOT_FOUND",
@@ -1170,10 +1206,40 @@
   "programmes": 89
  },
  {
+  "title": "UK - QVC Beauty (shopping)",
+  "tvg_id": "QVCBeauty.uk@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": [
+   "QVC.Beauty.uk"
+  ]
+ },
+ {
+  "title": "UK - QVC Extra (shopping)",
+  "tvg_id": "QVCExtra.uk@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": [
+   "QVC.Extra.uk"
+  ]
+ },
+ {
+  "title": "UK - QVC Style (shopping)",
+  "tvg_id": "QVCStyle.uk@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
   "title": "UK - TalkTV (news e dibattiti)",
   "tvg_id": "TalkTV.uk@SD",
   "status": "ID_NOT_FOUND",
   "suggestions": []
+ },
+ {
+  "title": "UK - TJC (shopping, gioielli)",
+  "tvg_id": "TJC.uk@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": [
+   "TJC.uk"
+  ]
  },
  {
   "title": "US - ABC News Live (news)",
@@ -1243,6 +1309,18 @@
   "suggestions": []
  },
  {
+  "title": "US - Fashion Finds (shopping, moda)",
+  "tvg_id": "FashionFinds.us@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "US - Gem Shopping Network (shopping, gioielli)",
+  "tvg_id": "GemShoppingNetwork.us@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
   "title": "US - HSN (shopping)",
   "tvg_id": "HSN.Home.Shopping.Network.HD.us2",
   "status": "EPG_OK",
@@ -1250,6 +1328,12 @@
    "US2"
   ],
   "programmes": 96
+ },
+ {
+  "title": "US - HSN 2 (shopping)",
+  "tvg_id": "HSN2.us@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
  },
  {
   "title": "US - MeTV Toons (cartoni classici)",
@@ -1296,6 +1380,18 @@
    "US2"
   ],
   "programmes": 76
+ },
+ {
+  "title": "US - QVC 2 (shopping)",
+  "tvg_id": "QVC2.us@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "US - QVC 3 (shopping)",
+  "tvg_id": "QVC3.us@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
  },
  {
   "title": "US - Stories by AMC (serie)",
