@@ -744,12 +744,6 @@
   ]
  },
  {
-  "title": "CL - Bío Bío TV (news)",
-  "tvg_id": "BioBioTV.cl@SD",
-  "status": "ID_NOT_FOUND",
-  "suggestions": []
- },
- {
   "title": "CO - Noticias RCN (news)",
   "tvg_id": "",
   "status": "NO_TVG_ID"
@@ -1084,12 +1078,6 @@
   "suggestions": []
  },
  {
-  "title": "MX - Azteca Internacional (generalista)",
-  "tvg_id": "ESBD1300004IG",
-  "status": "ID_NOT_FOUND",
-  "suggestions": []
- },
- {
   "title": "MX - Azteca Uno +1 (generalista)",
   "tvg_id": "AztecaUno.mx@Plus1",
   "status": "ID_NOT_FOUND",
@@ -1312,12 +1300,6 @@
  {
   "title": "US - Gem Shopping Network (shopping, gioielli)",
   "tvg_id": "GemShoppingNetwork.us@SD",
-  "status": "ID_NOT_FOUND",
-  "suggestions": []
- },
- {
-  "title": "US - Hallmark Movies & More (film)",
-  "tvg_id": "HallmarkMoviesMore.us",
   "status": "ID_NOT_FOUND",
   "suggestions": []
  },

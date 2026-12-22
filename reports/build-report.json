@@ -136,7 +136,6 @@
   "KR - Hyundai Home Shopping (shopping)",
   "IT - Casa Italia 53 (shopping)",
   "IT - Donna Shopping TV (shopping)",
-  "MX - Azteca Internacional (generalista)",
   "UK - QVC Beauty (shopping)",
   "UK - QVC Extra (shopping)",
   "UK - QVC Style (shopping)",
@@ -245,7 +244,6 @@
   "KR - Hyundai Home Shopping (shopping)",
   "IT - Casa Italia 53 (shopping)",
   "IT - Donna Shopping TV (shopping)",
-  "MX - Azteca Internacional (generalista)",
   "UK - QVC Beauty (shopping)",
   "UK - QVC Extra (shopping)",
   "UK - QVC Style (shopping)",
@@ -640,10 +638,6 @@
    "url": "https://5f22d76e220e1.streamlock.net/fascinotv/fascinotv/playlist.m3u8",
    "alternatives": 0
   },
-  "MX - Azteca Internacional (generalista)": {
-   "url": "https://jmp2.uk/stvp-ESBD1300004IG",
-   "alternatives": 0
-  },
   "UK - QVC Beauty (shopping)": {
    "url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qby/master.m3u8",
    "alternatives": 2
@@ -870,7 +864,7 @@
   "US - Mythbusters (documentari)": "REACHABLE_ONLY",
   "US - Tastemade (cucina e viaggi)": "REACHABLE_ONLY",
   "UK - Top Gear (motori)": "REACHABLE_ONLY",
-  "US - Hallmark Movies & More (film)": "STREAM_OK",
+  "US - Hallmark Movies & More (film)": "REACHABLE_ONLY",
   "UK - GREAT! Movies (film)": "REACHABLE_ONLY",
   "US - beIN SPORTS XTRA (sport)": "STREAM_OK",
   "US - Tennis Channel (sport)": "REACHABLE_ONLY",
@@ -918,7 +912,7 @@
   "MX - Azteca Uno +1 (generalista)": "STREAM_OK",
   "AR - Canal 26 (news)": "REACHABLE_ONLY",
   "AR - TyC Sports (sport)": "REACHABLE_ONLY",
-  "CL - Bío Bío TV (news)": "STREAM_OK",
+  "CL - Bío Bío TV (news)": "REACHABLE_ONLY",
   "US - NBC San Francisco KNTV (network)": "STREAM_OK",
   "US - NBC Chicago WMAQ (network)": "STREAM_OK",
   "US - NBC Dallas KXAS (network)": "STREAM_OK",
@@ -941,7 +935,7 @@
   "SN - Yu-Gi-Oh!": "REACHABLE_ONLY",
   "SN - Elisa di Rivombrosa": "REACHABLE_ONLY",
   "SN - Hercules": "REACHABLE_ONLY",
-  "SN - Xena": "STREAM_OK",
+  "SN - Xena": "REACHABLE_ONLY",
   "SN - Quantum Leap": "REACHABLE_ONLY",
   "SN - Storie Criminali": "REACHABLE_ONLY",
   "SN - Soap Turco": "STREAM_OK",
@@ -985,7 +979,6 @@
   "KR - Hyundai Home Shopping (shopping)": "STREAM_OK",
   "IT - Casa Italia 53 (shopping)": "REACHABLE_ONLY",
   "IT - Donna Shopping TV (shopping)": "UNREACHABLE",
-  "MX - Azteca Internacional (generalista)": "STREAM_OK",
   "UK - QVC Beauty (shopping)": "STREAM_OK",
   "UK - QVC Extra (shopping)": "STREAM_OK",
   "UK - QVC Style (shopping)": "STREAM_OK",
