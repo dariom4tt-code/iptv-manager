@@ -307,10 +307,6 @@
   "url": "https://jmp2.uk/stvp-USAJ30000039U",
   "alternatives": 0
  },
- "DE - QVC (shopping)": {
-  "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8",
-  "alternatives": 1
- },
  "DE - HSE (shopping)": {
   "url": "https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8",
   "alternatives": 1
@@ -350,14 +346,6 @@
  "IT - Donna Shopping TV (shopping)": {
   "url": "https://5f22d76e220e1.streamlock.net/fascinotv/fascinotv/playlist.m3u8",
   "alternatives": 0
- },
- "DE - QVC Style (shopping)": {
-  "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8",
-  "alternatives": 1
- },
- "DE - QVC Zwei (shopping)": {
-  "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8",
-  "alternatives": 1
  },
  "MX - Azteca Internacional (generalista)": {
   "url": "https://jmp2.uk/stvp-ESBD1300004IG",

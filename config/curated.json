@@ -1335,17 +1335,6 @@
    "type": "streams",
    "source": "iptvorg-all",
    "tvg_ids": [
-    "QVC.de@SD"
-   ],
-   "name": "DE - QVC (shopping)",
-   "group": "Germania",
-   "hold": true,
-   "priority": true
-  },
-  {
-   "type": "streams",
-   "source": "iptvorg-all",
-   "tvg_ids": [
     "HSE.de@SD"
    ],
    "name": "DE - HSE (shopping)",
@@ -1448,28 +1437,6 @@
    "name": "IT - Donna Shopping TV (shopping)",
    "group": "Italia (altri)",
    "hold": true
-  },
-  {
-   "type": "streams",
-   "source": "iptvorg-all",
-   "tvg_ids": [
-    "QVCStyle.de@SD"
-   ],
-   "name": "DE - QVC Style (shopping)",
-   "group": "Germania",
-   "hold": true,
-   "priority": true
-  },
-  {
-   "type": "streams",
-   "source": "iptvorg-all",
-   "tvg_ids": [
-    "QVCZwei.de@SD"
-   ],
-   "name": "DE - QVC Zwei (shopping)",
-   "group": "Germania",
-   "hold": true,
-   "priority": true
   },
   {
    "type": "streams",
@@ -1655,6 +1622,36 @@
    "group": "Italia (regionali)",
    "hold": true,
    "priority": true
+  },
+  {
+   "type": "direct",
+   "url": "https://qvcde-live5.akamaized.net/cmaf/live/20000655/DEQVC1CLN/master.m3u8",
+   "name": "DE - QVC (shopping)",
+   "group": "Germania",
+   "hold": true,
+   "priority": true,
+   "skip_policy": true,
+   "note": "URL letto dal sito qvc.de (oLiveStreams), 22/12/2026"
+  },
+  {
+   "type": "direct",
+   "url": "https://qvcde-voslive.akamaized.net/Content/HLS/Live/channel(a76ed561-562f-455c-ef74-e20c46a090ef)/variant.m3u8",
+   "name": "DE - QVC Style (shopping)",
+   "group": "Germania",
+   "hold": true,
+   "priority": true,
+   "skip_policy": true,
+   "note": "URL letto dal sito qvc.de (oLiveStreams), 22/12/2026"
+  },
+  {
+   "type": "direct",
+   "url": "https://qvcde-voslive.akamaized.net/Content/HLS/Live/channel(a4433f54-ff00-9393-429b-9eac7a9fdd29)/variant.m3u8",
+   "name": "DE - QVC 2 (shopping)",
+   "group": "Germania",
+   "hold": true,
+   "priority": true,
+   "skip_policy": true,
+   "note": "URL letto dal sito qvc.de (oLiveStreams), 22/12/2026"
   }
  ]
 }

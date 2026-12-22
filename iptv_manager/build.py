@@ -158,6 +158,9 @@ def build(production_text: str, sources: dict, prev_selected: dict | None = None
                 ch = finish(e, {"tvg-id": cat.tvg_id, "tvg-logo": cat.attrs.get("tvg-logo", "")}, final)
                 if final != cat.url:
                     rep.setdefault("resolved", []).append(key)
+        elif t == "direct":  # URL indicato dall'utente (letto dal sito ufficiale del canale)
+            ok, why = url_allowed(e["url"], policy) if not e.get("skip_policy") else (True, "")
+            ch = finish(e, {"tvg-id": e.get("tvg_id", ""), "tvg-logo": e.get("logo", "")}, e["url"])
         elif t == "streams":
             pl = sources.get(e["source"])
             cands = []
