@@ -83,10 +83,6 @@
   "url": "https://d2bog959vw5xq.cloudfront.net/playlist/amg00627-banijayfast-mythbusters-samsungau/playlist.m3u8",
   "alternatives": 1
  },
- "US - Hell's Kitchen (reality cucina)": {
-  "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
-  "alternatives": 1
- },
  "US - Tastemade (cucina e viaggi)": {
   "url": "https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/playlist/rakutenAA-tm-intl-aus-rakuten-eu/playlist.m3u8",
   "alternatives": 1
@@ -307,10 +303,6 @@
   "url": "https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8",
   "alternatives": 1
  },
- "US - The Price Is Right (game show)": {
-  "url": "https://jmp2.uk/stvp-US5000052H1",
-  "alternatives": 0
- },
  "US - Dry Bar Comedy (stand-up)": {
   "url": "https://jmp2.uk/stvp-USAJ30000039U",
   "alternatives": 0
@@ -355,12 +347,20 @@
   "url": "https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8",
   "alternatives": 1
  },
- "IT - Juwelo (shopping, gioielli)": {
-  "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/7841/7841_264_live.m3u8",
-  "alternatives": 1
- },
  "IT - Donna Shopping TV (shopping)": {
   "url": "https://5f22d76e220e1.streamlock.net/fascinotv/fascinotv/playlist.m3u8",
+  "alternatives": 0
+ },
+ "DE - QVC Style (shopping)": {
+  "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8",
+  "alternatives": 1
+ },
+ "DE - QVC Zwei (shopping)": {
+  "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8",
+  "alternatives": 1
+ },
+ "MX - Azteca Internacional (generalista)": {
+  "url": "https://jmp2.uk/stvp-ESBD1300004IG",
   "alternatives": 0
  }
 }

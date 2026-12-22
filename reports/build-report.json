@@ -27,7 +27,6 @@
   "UK - BBC Two (generalista)",
   "UK - Channel 4 (generalista)",
   "US - Mythbusters (documentari)",
-  "US - Hell's Kitchen (reality cucina)",
   "US - Tastemade (cucina e viaggi)",
   "UK - Top Gear (motori)",
   "US - beIN SPORTS XTRA (sport)",
@@ -57,8 +56,6 @@
   "SN - Vita da Strega",
   "SN - Masha e Orso",
   "SN - Baby Shark",
-  "SN - Top Gear",
-  "SN - Mayday",
   "SN - Gambero Rosso",
   "SN - BBC Earth",
   "SN - BBC Series",
@@ -99,11 +96,7 @@
   "SN - Quantum Leap",
   "SN - Storie Criminali",
   "SN - Soap Turco",
-  "SN - Golf",
-  "SN - Motoretrò",
-  "SN - Automoto",
   "SN - Naturetime",
-  "SN - Waterbear",
   "SN - Failarmy",
   "SN - People Are Awesome",
   "SN - Hot Ones",
@@ -133,7 +126,6 @@
   "UK - BBC Food (cucina)",
   "UK - BBC Home & Garden (lifestyle)",
   "UK - TalkTV (news e dibattiti)",
-  "US - The Price Is Right (game show)",
   "US - Dry Bar Comedy (stand-up)",
   "DE - QVC (shopping)",
   "DE - HSE (shopping)",
@@ -145,8 +137,10 @@
   "KR - GS Shop (shopping)",
   "KR - Hyundai Home Shopping (shopping)",
   "IT - Casa Italia 53 (shopping)",
-  "IT - Juwelo (shopping, gioielli)",
-  "IT - Donna Shopping TV (shopping)"
+  "IT - Donna Shopping TV (shopping)",
+  "DE - QVC Style (shopping)",
+  "DE - QVC Zwei (shopping)",
+  "MX - Azteca Internacional (generalista)"
  ],
  "held": [
   "ES - DW Español (news)",
@@ -169,7 +163,6 @@
   "UK - BBC Two (generalista)",
   "UK - Channel 4 (generalista)",
   "US - Mythbusters (documentari)",
-  "US - Hell's Kitchen (reality cucina)",
   "US - Tastemade (cucina e viaggi)",
   "UK - Top Gear (motori)",
   "US - Hallmark Movies & More (film)",
@@ -228,7 +221,6 @@
   "UK - BBC Food (cucina)",
   "UK - BBC Home & Garden (lifestyle)",
   "UK - TalkTV (news e dibattiti)",
-  "US - The Price Is Right (game show)",
   "US - Dry Bar Comedy (stand-up)",
   "DE - QVC (shopping)",
   "DE - HSE (shopping)",
@@ -240,8 +232,10 @@
   "KR - GS Shop (shopping)",
   "KR - Hyundai Home Shopping (shopping)",
   "IT - Casa Italia 53 (shopping)",
-  "IT - Juwelo (shopping, gioielli)",
-  "IT - Donna Shopping TV (shopping)"
+  "IT - Donna Shopping TV (shopping)",
+  "DE - QVC Style (shopping)",
+  "DE - QVC Zwei (shopping)",
+  "MX - Azteca Internacional (generalista)"
  ],
  "not_found": [
   "US - Baywatch (serie): nessun candidato valido in iptvorg-all",
@@ -348,10 +342,6 @@
   },
   "US - Mythbusters (documentari)": {
    "url": "https://d2bog959vw5xq.cloudfront.net/playlist/amg00627-banijayfast-mythbusters-samsungau/playlist.m3u8",
-   "alternatives": 1
-  },
-  "US - Hell's Kitchen (reality cucina)": {
-   "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
    "alternatives": 1
   },
   "US - Tastemade (cucina e viaggi)": {
@@ -574,10 +564,6 @@
    "url": "https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8",
    "alternatives": 1
   },
-  "US - The Price Is Right (game show)": {
-   "url": "https://jmp2.uk/stvp-US5000052H1",
-   "alternatives": 0
-  },
   "US - Dry Bar Comedy (stand-up)": {
    "url": "https://jmp2.uk/stvp-USAJ30000039U",
    "alternatives": 0
@@ -622,12 +608,20 @@
    "url": "https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8",
    "alternatives": 1
   },
-  "IT - Juwelo (shopping, gioielli)": {
-   "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/7841/7841_264_live.m3u8",
-   "alternatives": 1
-  },
   "IT - Donna Shopping TV (shopping)": {
    "url": "https://5f22d76e220e1.streamlock.net/fascinotv/fascinotv/playlist.m3u8",
+   "alternatives": 0
+  },
+  "DE - QVC Style (shopping)": {
+   "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8",
+   "alternatives": 1
+  },
+  "DE - QVC Zwei (shopping)": {
+   "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8",
+   "alternatives": 1
+  },
+  "MX - Azteca Internacional (generalista)": {
+   "url": "https://jmp2.uk/stvp-ESBD1300004IG",
    "alternatives": 0
   }
  },
@@ -678,8 +672,6 @@
   "SN - Vita da Strega",
   "SN - Masha e Orso",
   "SN - Baby Shark",
-  "SN - Top Gear",
-  "SN - Mayday",
   "SN - Gambero Rosso",
   "SN - BBC Earth",
   "SN - BBC Series",
@@ -702,11 +694,7 @@
   "SN - Quantum Leap",
   "SN - Storie Criminali",
   "SN - Soap Turco",
-  "SN - Golf",
-  "SN - Motoretrò",
-  "SN - Automoto",
   "SN - Naturetime",
-  "SN - Waterbear",
   "SN - Failarmy",
   "SN - People Are Awesome",
   "SN - Hot Ones",
@@ -800,14 +788,13 @@
   "UK - BBC Two (generalista)": "STREAM_OK",
   "UK - Channel 4 (generalista)": "STREAM_OK",
   "US - Mythbusters (documentari)": "REACHABLE_ONLY",
-  "US - Hell's Kitchen (reality cucina)": "STREAM_OK",
   "US - Tastemade (cucina e viaggi)": "REACHABLE_ONLY",
   "UK - Top Gear (motori)": "REACHABLE_ONLY",
   "US - Hallmark Movies & More (film)": "REACHABLE_ONLY",
   "UK - GREAT! Movies (film)": "REACHABLE_ONLY",
   "US - beIN SPORTS XTRA (sport)": "STREAM_OK",
   "US - Tennis Channel (sport)": "REACHABLE_ONLY",
-  "UK - Teletubbies (cartoni)": "REACHABLE_ONLY",
+  "UK - Teletubbies (cartoni)": "STREAM_OK",
   "US - MeTV Toons (cartoni classici)": "STREAM_OK",
   "US - Docurama (documentari)": "UNREACHABLE",
   "UK - History Hit (documentari)": "STREAM_OK",
@@ -837,8 +824,6 @@
   "SN - Vita da Strega": "STREAM_OK",
   "SN - Masha e Orso": "REACHABLE_ONLY",
   "SN - Baby Shark": "STREAM_OK",
-  "SN - Top Gear": "REACHABLE_ONLY",
-  "SN - Mayday": "REACHABLE_ONLY",
   "SN - Gambero Rosso": "REACHABLE_ONLY",
   "SN - BBC Earth": "REACHABLE_ONLY",
   "SN - BBC Series": "REACHABLE_ONLY",
@@ -877,14 +862,10 @@
   "SN - Elisa di Rivombrosa": "REACHABLE_ONLY",
   "SN - Hercules": "REACHABLE_ONLY",
   "SN - Xena": "REACHABLE_ONLY",
-  "SN - Quantum Leap": "STREAM_OK",
+  "SN - Quantum Leap": "REACHABLE_ONLY",
   "SN - Storie Criminali": "REACHABLE_ONLY",
   "SN - Soap Turco": "STREAM_OK",
-  "SN - Golf": "REACHABLE_ONLY",
-  "SN - Motoretrò": "REACHABLE_ONLY",
-  "SN - Automoto": "REACHABLE_ONLY",
   "SN - Naturetime": "REACHABLE_ONLY",
-  "SN - Waterbear": "REACHABLE_ONLY",
   "SN - Failarmy": "STREAM_OK",
   "SN - People Are Awesome": "STREAM_OK",
   "SN - Hot Ones": "REACHABLE_ONLY",
@@ -897,7 +878,7 @@
   "ES - ETB 2 (regionale)": "REACHABLE_ONLY",
   "ES - TVG Galicia (regionale)": "STREAM_OK",
   "ES - TRECE (generalista)": "STREAM_OK",
-  "ES - Real Madrid TV (sport)": "STREAM_OK",
+  "ES - Real Madrid TV (sport)": "REACHABLE_ONLY",
   "ES - Star TVE (fiction, RTVE)": "STREAM_OK",
   "ES - La 1 alt. (generalista, RTVE)": "REACHABLE_ONLY",
   "ES - La 2 alt. (cultura, RTVE)": "STREAM_OK",
@@ -913,7 +894,6 @@
   "UK - BBC Food (cucina)": "STREAM_OK",
   "UK - BBC Home & Garden (lifestyle)": "STREAM_OK",
   "UK - TalkTV (news e dibattiti)": "STREAM_OK",
-  "US - The Price Is Right (game show)": "STREAM_OK",
   "US - Dry Bar Comedy (stand-up)": "STREAM_OK",
   "DE - QVC (shopping)": "REACHABLE_ONLY",
   "DE - HSE (shopping)": "STREAM_OK",
@@ -925,8 +905,10 @@
   "KR - GS Shop (shopping)": "STREAM_OK",
   "KR - Hyundai Home Shopping (shopping)": "STREAM_OK",
   "IT - Casa Italia 53 (shopping)": "REACHABLE_ONLY",
-  "IT - Juwelo (shopping, gioielli)": "STREAM_OK",
-  "IT - Donna Shopping TV (shopping)": "UNREACHABLE"
+  "IT - Donna Shopping TV (shopping)": "UNREACHABLE",
+  "DE - QVC Style (shopping)": "REACHABLE_ONLY",
+  "DE - QVC Zwei (shopping)": "REACHABLE_ONLY",
+  "MX - Azteca Internacional (generalista)": "STREAM_OK"
  },
  "source_errors": {},
  "warnings": [
