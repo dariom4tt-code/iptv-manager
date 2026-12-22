@@ -1,21 +1,77 @@
 {
- "32 | QVC": {
-  "url": "https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8",
+ "PROP- Antenna Sud (720p)": {
+  "url": "https://live.antennasudwebtv.it:9443/hls/vod.m3u8",
+  "http": 0,
+  "redirects": [],
+  "final_host": "live.antennasudwebtv.it:9443",
+  "content_type": "",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ "PROP- Antenna Sicilia (720p)": {
+  "url": "https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8",
   "http": 200,
   "redirects": [],
-  "final_host": "qrg.akamaized.net",
-  "content_type": "application/x-mpegURL",
+  "final_host": "antennasicilialive.cdn.netrw.it",
+  "content_type": "application/vnd.apple.mpegurl",
   "manifest": {
-   "version": "4",
+   "version": "7",
    "master": true,
    "codecs": [
+    "avc1.4d401e,mp4a.40.2",
+    "avc1.4d401f,mp4a.40.2",
+    "avc1.4d4028,mp4a.40.2",
+    "mp4a.40.2"
+   ],
+   "resolutions": [
+    "1024x576",
+    "1280x720",
+    "1600x900",
+    "768x432"
+   ],
+   "audio_groups": [
+    "#EXT-X-MEDIA:NAME=\"ita\",TYPE=AUDIO,LANGUAGE=\"ita\",GROUP-ID=\"audio_mp4a.40.2_192000\",CODECS=\"mp4a.40.2\",DEFAULT=YES,AUTOSELECT=YES,URI=\"media-audio-stream-1.m3u8\""
+   ],
+   "subtitles": false,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "#EXTM3U",
+    "#EXT-X-VERSION:7",
+    "",
+    "# Audio/subtitles",
+    "#EXT-X-MEDIA:NAME=\"ita\",TYPE=AUDIO,LANGUAGE=\"ita\",GROUP-ID=\"audio_mp4a.40.2_192000\",CODECS=\"mp4a.40.2\",DEFAULT",
+    ""
+   ]
+  },
+  "streams": []
+ },
+ "PROP- La C TV (720p)": {
+  "url": "https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8",
+  "http": 200,
+  "redirects": [
+   [
+    302,
+    "https://StreamCdnP11-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8"
+   ]
+  ],
+  "final_host": "StreamCdnP11-f5842579ff984c1c98d63b8d789673eb.msvdn.net",
+  "content_type": "application/vnd.apple.mpegurl",
+  "manifest": {
+   "version": "3",
+   "master": true,
+   "codecs": [
+    "avc1.4d4015,mp4a.40.2",
     "avc1.4d401e,mp4a.40.2",
     "avc1.4d401f,mp4a.40.2"
    ],
    "resolutions": [
+    "1024x576",
     "1280x720",
-    "720x480",
-    "960x540"
+    "534x300",
+    "640x360",
+    "854x480"
    ],
    "audio_groups": [],
    "subtitles": false,
@@ -25,31 +81,17 @@
    "video_range": [],
    "first_lines": [
     "#EXTM3U",
-    "#EXT-X-VERSION:4",
-    "#EXT-X-STREAM-INF:BANDWIDTH=491353,CODECS=\"avc1.4d401e,mp4a.40.2\",RESOLUTION=720x480,FRAME-RATE=25.000",
-    "4/480p.m3u8",
-    "#EXT-X-STREAM-INF:BANDWIDTH=2739179,CODECS=\"avc1.4d401f,mp4a.40.2\",RESOLUTION=1280x720,FRAME-RATE=25.000",
-    "1/720p.m3u8"
+    "#EXT-X-VERSION:3",
+    "#EXT-X-STREAM-INF:BANDWIDTH=3538000,CODECS=\"avc1.4d401f,mp4a.40.2\",RESOLUTION=1280x720",
+    "chunklist_b3228000.m3u8",
+    "#EXT-X-STREAM-INF:BANDWIDTH=2328000,CODECS=\"avc1.4d401f,mp4a.40.2\",RESOLUTION=1024x576",
+    "chunklist_b2128000.m3u8"
    ]
   },
   "streams": [
    {
-    "codec_name": "h264",
-    "profile": "Main",
-    "codec_type": "video",
-    "width": 720,
-    "height": 480,
-    "pix_fmt": "yuv420p",
-    "level": 30,
-    "avg_frame_rate": "25/1"
-   },
-   {
-    "codec_name": "aac",
-    "profile": "LC",
-    "codec_type": "audio",
-    "sample_rate": "48000",
-    "channels": 2,
-    "channel_layout": "stereo",
+    "codec_name": "timed_id3",
+    "codec_type": "data",
     "avg_frame_rate": "0/0"
    },
    {
@@ -72,11 +114,16 @@
     "avg_frame_rate": "0/0"
    },
    {
+    "codec_name": "timed_id3",
+    "codec_type": "data",
+    "avg_frame_rate": "0/0"
+   },
+   {
     "codec_name": "h264",
     "profile": "Main",
     "codec_type": "video",
-    "width": 960,
-    "height": 540,
+    "width": 1024,
+    "height": 576,
     "pix_fmt": "yuv420p",
     "level": 31,
     "avg_frame_rate": "25/1"
@@ -92,22 +139,116 @@
    }
   ]
  },
- "DE - HSE (shopping)": {
-  "url": "https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8",
+ "PROP- LaC News 24 (720p)": {
+  "url": "https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8",
   "http": 200,
-  "redirects": [],
-  "final_host": "hse24.akamaized.net",
-  "content_type": "application/x-mpegURL",
+  "redirects": [
+   [
+    302,
+    "https://StreamCdnG18-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8"
+   ]
+  ],
+  "final_host": "StreamCdnG18-f5842579ff984c1c98d63b8d789673eb.msvdn.net",
+  "content_type": "application/vnd.apple.mpegurl",
   "manifest": {
    "version": "3",
    "master": true,
    "codecs": [
-    "avc1.4d401f,mp4a.40.2",
-    "avc1.4d4028,mp4a.40.2"
+    "avc1.4d4015,mp4a.40.2",
+    "avc1.4d401e,mp4a.40.2",
+    "avc1.4d401f,mp4a.40.2"
    ],
    "resolutions": [
     "1024x576",
-    "1600x900",
+    "1280x720",
+    "534x300",
+    "640x360",
+    "854x480"
+   ],
+   "audio_groups": [],
+   "subtitles": false,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "#EXTM3U",
+    "#EXT-X-VERSION:3",
+    "#EXT-X-STREAM-INF:BANDWIDTH=3538000,CODECS=\"avc1.4d401f,mp4a.40.2\",RESOLUTION=1280x720",
+    "chunklist_b3228000.m3u8",
+    "#EXT-X-STREAM-INF:BANDWIDTH=2328000,CODECS=\"avc1.4d401f,mp4a.40.2\",RESOLUTION=1024x576",
+    "chunklist_b2128000.m3u8"
+   ]
+  },
+  "streams": [
+   {
+    "codec_name": "timed_id3",
+    "codec_type": "data",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 1280,
+    "height": 720,
+    "pix_fmt": "yuv420p",
+    "level": 31,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "timed_id3",
+    "codec_type": "data",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "pix_fmt": "yuv420p",
+    "level": 31,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   }
+  ]
+ },
+ "PROP- Telefriuli (1080p)": {
+  "url": "https://5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8",
+  "http": 200,
+  "redirects": [
+   [
+    302,
+    "https://StreamCdnP7-5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8"
+   ]
+  ],
+  "final_host": "StreamCdnP7-5757bf2aa08e42248fb9b9d620f5d900.msvdn.net",
+  "content_type": "application/vnd.apple.mpegurl",
+  "manifest": {
+   "version": "3",
+   "master": true,
+   "codecs": [
+    "avc1.64c028,mp4a.40.2"
+   ],
+   "resolutions": [
     "1920x1080"
    ],
    "audio_groups": [],
@@ -119,16 +260,19 @@
    "first_lines": [
     "#EXTM3U",
     "#EXT-X-VERSION:3",
-    "#EXT-X-INDEPENDENT-SEGMENTS",
-    "#EXT-X-STREAM-INF:BANDWIDTH=5847600,AVERAGE-BANDWIDTH=5055600,CODECS=\"avc1.4d4028,mp4a.40.2\",RESOLUTION=1920x1",
-    "https://hse24.akamaized.net/hls/live/2006663/hse24/master_1080p25.m3u8",
-    "#EXT-X-STREAM-INF:BANDWIDTH=5847600,AVERAGE-BANDWIDTH=5055600,CODECS=\"avc1.4d4028,mp4a.40.2\",RESOLUTION=1920x1"
+    "#EXT-X-STREAM-INF:BANDWIDTH=4507613,CODECS=\"avc1.64c028,mp4a.40.2\",RESOLUTION=1920x1080",
+    "chunklist.m3u8"
    ]
   },
   "streams": [
    {
+    "codec_name": "timed_id3",
+    "codec_type": "data",
+    "avg_frame_rate": "0/0"
+   },
+   {
     "codec_name": "h264",
-    "profile": "Main",
+    "profile": "High",
     "codec_type": "video",
     "width": 1920,
     "height": 1080,
@@ -144,59 +288,30 @@
     "channels": 2,
     "channel_layout": "stereo",
     "avg_frame_rate": "0/0"
-   },
-   {
-    "codec_name": "h264",
-    "codec_type": "video",
-    "width": 0,
-    "height": 0,
-    "level": -99,
-    "avg_frame_rate": "0/0"
-   },
-   {
-    "codec_name": "aac",
-    "codec_type": "audio",
-    "sample_rate": "0",
-    "channels": 0,
-    "avg_frame_rate": "0/0"
-   },
-   {
-    "codec_name": "h264",
-    "profile": "Main",
-    "codec_type": "video",
-    "width": 1600,
-    "height": 900,
-    "pix_fmt": "yuv420p",
-    "level": 40,
-    "avg_frame_rate": "25/1"
-   },
-   {
-    "codec_name": "aac",
-    "profile": "LC",
-    "codec_type": "audio",
-    "sample_rate": "48000",
-    "channels": 2,
-    "channel_layout": "stereo",
-    "avg_frame_rate": "0/0"
    }
   ]
  },
- "DE - HSE Extra (shopping)": {
-  "url": "https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8",
+ "PROP- Reteveneta (480p)": {
+  "url": "https://59d7d6f47d7fc.streamlock.net/reteveneta/reteveneta/playlist.m3u8",
+  "http": 0,
+  "redirects": [],
+  "final_host": "59d7d6f47d7fc.streamlock.net",
+  "content_type": "",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "PROP- Telecity Lombardia (1080p)": {
+  "url": "https://64b16f23efbee.streamlock.net/telecitylombardia/telecitylombardia/playlist.m3u8",
   "http": 200,
   "redirects": [],
-  "final_host": "hse24extra.akamaized.net",
-  "content_type": "application/x-mpegURL",
+  "final_host": "64b16f23efbee.streamlock.net",
+  "content_type": "application/vnd.apple.mpegurl",
   "manifest": {
    "version": "3",
    "master": true,
    "codecs": [
-    "avc1.4d401f,mp4a.40.2",
-    "avc1.4d4028,mp4a.40.2"
+    "avc1.640028,mp4a.40.2"
    ],
    "resolutions": [
-    "1024x576",
-    "1600x900",
     "1920x1080"
    ],
    "audio_groups": [],
@@ -208,16 +323,19 @@
    "first_lines": [
     "#EXTM3U",
     "#EXT-X-VERSION:3",
-    "#EXT-X-INDEPENDENT-SEGMENTS",
-    "#EXT-X-STREAM-INF:BANDWIDTH=5847600,AVERAGE-BANDWIDTH=5055600,CODECS=\"avc1.4d4028,mp4a.40.2\",RESOLUTION=1920x1",
-    "https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/master_1080p25.m3u8",
-    "#EXT-X-STREAM-INF:BANDWIDTH=5847600,AVERAGE-BANDWIDTH=5055600,CODECS=\"avc1.4d4028,mp4a.40.2\",RESOLUTION=1920x1"
+    "#EXT-X-STREAM-INF:BANDWIDTH=1714560,CODECS=\"avc1.640028,mp4a.40.2\",RESOLUTION=1920x1080",
+    "chunklist_w1812762693.m3u8"
    ]
   },
   "streams": [
    {
+    "codec_name": "timed_id3",
+    "codec_type": "data",
+    "avg_frame_rate": "0/0"
+   },
+   {
     "codec_name": "h264",
-    "profile": "Main",
+    "profile": "High",
     "codec_type": "video",
     "width": 1920,
     "height": 1080,
@@ -233,59 +351,26 @@
     "channels": 2,
     "channel_layout": "stereo",
     "avg_frame_rate": "0/0"
-   },
-   {
-    "codec_name": "h264",
-    "codec_type": "video",
-    "width": 0,
-    "height": 0,
-    "level": -99,
-    "avg_frame_rate": "0/0"
-   },
-   {
-    "codec_name": "aac",
-    "codec_type": "audio",
-    "sample_rate": "0",
-    "channels": 0,
-    "avg_frame_rate": "0/0"
-   },
-   {
-    "codec_name": "h264",
-    "profile": "Main",
-    "codec_type": "video",
-    "width": 1600,
-    "height": 900,
-    "pix_fmt": "yuv420p",
-    "level": 40,
-    "avg_frame_rate": "25/1"
-   },
-   {
-    "codec_name": "aac",
-    "profile": "LC",
-    "codec_type": "audio",
-    "sample_rate": "48000",
-    "channels": 2,
-    "channel_layout": "stereo",
-    "avg_frame_rate": "0/0"
    }
   ]
  },
- "DE - HSE Trend (shopping)": {
-  "url": "https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8",
+ "PROP- Teleromagna (480p)": {
+  "url": "https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8",
   "http": 200,
   "redirects": [],
-  "final_host": "hse24trend.akamaized.net",
-  "content_type": "application/x-mpegURL",
+  "final_host": "livetr.teleromagna.it",
+  "content_type": "application/vnd.apple.mpegurl",
   "manifest": {
    "version": "3",
    "master": true,
    "codecs": [
-    "avc1.4d401f,mp4a.40.2",
+    "avc1.4d4015,mp4a.40.2",
     "avc1.77.30,mp4a.40.2"
    ],
    "resolutions": [
-    "1024x576",
-    "768x432"
+    "426x240",
+    "640x360",
+    "854x480"
    ],
    "audio_groups": [],
    "subtitles": false,
@@ -296,10 +381,10 @@
    "first_lines": [
     "#EXTM3U",
     "#EXT-X-VERSION:3",
-    "#EXT-X-INDEPENDENT-SEGMENTS",
-    "#EXT-X-STREAM-INF:BANDWIDTH=2249280,AVERAGE-BANDWIDTH=1953600,CODECS=\"avc1.4d401f,mp4a.40.2\",RESOLUTION=1024x5",
-    "https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/master_576_1p25.m3u8",
-    "#EXT-X-STREAM-INF:BANDWIDTH=2249280,AVERAGE-BANDWIDTH=1953600,CODECS=\"avc1.4d401f,mp4a.40.2\",RESOLUTION=1024x5"
+    "#EXT-X-STREAM-INF:BANDWIDTH=1086452,RESOLUTION=854x480,CODECS=\"avc1.77.30,mp4a.40.2\"",
+    "live/teleromagna480/chunks.m3u8?nimblesessionid=162491871",
+    "#EXT-X-STREAM-INF:BANDWIDTH=580031,RESOLUTION=640x360,CODECS=\"avc1.77.30,mp4a.40.2\"",
+    "live/teleromagna360/chunks.m3u8?nimblesessionid=162491871"
    ]
   },
   "streams": [
@@ -307,10 +392,98 @@
     "codec_name": "h264",
     "profile": "Main",
     "codec_type": "video",
-    "width": 1024,
-    "height": 576,
+    "width": 854,
+    "height": 480,
     "pix_fmt": "yuv420p",
-    "level": 31,
+    "level": 30,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "44100",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 640,
+    "height": 360,
+    "pix_fmt": "yuv420p",
+    "level": 30,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "44100",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 426,
+    "height": 240,
+    "pix_fmt": "yuv420p",
+    "level": 21,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "44100",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   }
+  ]
+ },
+ "PROP- TV Prato (1080p)": {
+  "url": "https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8",
+  "http": 200,
+  "redirects": [],
+  "final_host": "live.mariatvcdn.com",
+  "content_type": "application/vnd.apple.mpegurl",
+  "manifest": {
+   "version": "3",
+   "master": true,
+   "codecs": [
+    "avc1.640028,mp4a.40.2"
+   ],
+   "resolutions": [
+    "1920x1080"
+   ],
+   "audio_groups": [],
+   "subtitles": false,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "#EXTM3U",
+    "#EXT-X-VERSION:3",
+    "#EXT-X-STREAM-INF:BANDWIDTH=2211656,FRAME-RATE=25,RESOLUTION=1920x1080,CODECS=\"avc1.640028,mp4a.40.2\"",
+    "chunks.m3u8"
+   ]
+  },
+  "streams": [
+   {
+    "codec_name": "h264",
+    "profile": "High",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "level": 40,
     "avg_frame_rate": "25/1"
    },
    {
@@ -321,28 +494,57 @@
     "channels": 2,
     "channel_layout": "stereo",
     "avg_frame_rate": "0/0"
-   },
+   }
+  ]
+ },
+ "PROP- eTv Marche (720p)": {
+  "url": "https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8",
+  "http": 0,
+  "redirects": [],
+  "final_host": "live.ipstream.it",
+  "content_type": "",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "PROP- Kiss Kiss Napoli TV (720p)": {
+  "url": "https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8",
+  "http": 200,
+  "redirects": [],
+  "final_host": "58f12ffd2447a.streamlock.net",
+  "content_type": "application/vnd.apple.mpegurl",
+  "manifest": {
+   "version": "3",
+   "master": true,
+   "codecs": [
+    "avc1.64001f,mp4a.40.2"
+   ],
+   "resolutions": [
+    "1280x720"
+   ],
+   "audio_groups": [],
+   "subtitles": false,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "#EXTM3U",
+    "#EXT-X-VERSION:3",
+    "#EXT-X-STREAM-INF:BANDWIDTH=2612448,CODECS=\"avc1.64001f,mp4a.40.2\",RESOLUTION=1280x720",
+    "chunklist_w252514764.m3u8"
+   ]
+  },
+  "streams": [
    {
-    "codec_name": "h264",
-    "codec_type": "video",
-    "width": 0,
-    "height": 0,
-    "level": -99,
+    "codec_name": "timed_id3",
+    "codec_type": "data",
     "avg_frame_rate": "0/0"
    },
    {
-    "codec_name": "aac",
-    "codec_type": "audio",
-    "sample_rate": "0",
-    "channels": 0,
-    "avg_frame_rate": "0/0"
-   },
-   {
     "codec_name": "h264",
-    "profile": "Main",
+    "profile": "High",
     "codec_type": "video",
-    "width": 1024,
-    "height": 576,
+    "width": 1280,
+    "height": 720,
     "pix_fmt": "yuv420p",
     "level": 31,
     "avg_frame_rate": "25/1"
@@ -358,43 +560,8 @@
    }
   ]
  },
- "DE - QVC (shopping)": {
-  "url": "https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8",
-  "http": 200,
-  "redirects": [],
-  "final_host": "qvcde-live.akamaized.net",
-  "content_type": "application/x-mpegURL",
-  "manifest": {
-   "version": "4",
-   "master": true,
-   "codecs": [
-    "avc1.64001e,mp4a.40.2",
-    "avc1.64001f,mp4a.40.2"
-   ],
-   "resolutions": [
-    "640x360",
-    "768x432",
-    "960x540"
-   ],
-   "audio_groups": [],
-   "subtitles": false,
-   "fmp4_init": false,
-   "ext_x_define": false,
-   "encrypted": [],
-   "video_range": [],
-   "first_lines": [
-    "#EXTM3U",
-    "#EXT-X-VERSION:4",
-    "#EXT-X-STREAM-INF:BANDWIDTH=1717440,CODECS=\"avc1.64001f,mp4a.40.2\",RESOLUTION=960x540,FRAME-RATE=25.000",
-    "1/1.m3u8",
-    "#EXT-X-STREAM-INF:BANDWIDTH=1452810,CODECS=\"avc1.64001e,mp4a.40.2\",RESOLUTION=768x432,FRAME-RATE=25.000",
-    "2/2.m3u8"
-   ]
-  },
-  "streams": []
- },
- "UK - QVC (shopping)": {
-  "url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8",
+ "PROP- QVC Beauty (540p)": {
+  "url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qby/master.m3u8",
   "http": 200,
   "redirects": [],
   "final_host": "qvcuk-live.akamaized.net",
@@ -487,8 +654,196 @@
    }
   ]
  },
- "US - HSN (shopping)": {
-  "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8",
+ "PROP- QVC Extra (540p)": {
+  "url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qex/master.m3u8",
+  "http": 200,
+  "redirects": [],
+  "final_host": "qvcuk-live.akamaized.net",
+  "content_type": "application/x-mpegURL",
+  "manifest": {
+   "version": "3",
+   "master": true,
+   "codecs": [
+    "avc1.4D4015,mp4a.40.2",
+    "avc1.4D401E,mp4a.40.2",
+    "avc1.4D401F,mp4a.40.2"
+   ],
+   "resolutions": [
+    "480x270",
+    "640x360",
+    "960x540"
+   ],
+   "audio_groups": [],
+   "subtitles": false,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "#EXTM3U",
+    "#EXT-X-VERSION:3",
+    "#EXT-X-INDEPENDENT-SEGMENTS",
+    "#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1781313,AVERAGE-BANDWIDTH=1484428,CODECS=\"avc1.4D401E,mp4a.40.2\",RESO",
+    "stream_02/index.m3u8",
+    "#EXT-X-I-FRAME-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=111332,AVERAGE-BANDWIDTH=92776,CODECS=\"avc1.4D401E,mp4a.40.2\""
+   ]
+  },
+  "streams": [
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 640,
+    "height": 360,
+    "pix_fmt": "yuv420p",
+    "level": 30,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 480,
+    "height": 270,
+    "pix_fmt": "yuv420p",
+    "level": 21,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "level": 31,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   }
+  ]
+ },
+ "PROP- QVC Style (United Kingdom) (540p)": {
+  "url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qst/master.m3u8",
+  "http": 200,
+  "redirects": [],
+  "final_host": "qvcuk-live.akamaized.net",
+  "content_type": "application/x-mpegURL",
+  "manifest": {
+   "version": "3",
+   "master": true,
+   "codecs": [
+    "avc1.4D4015,mp4a.40.2",
+    "avc1.4D401E,mp4a.40.2",
+    "avc1.4D401F,mp4a.40.2"
+   ],
+   "resolutions": [
+    "480x270",
+    "640x360",
+    "960x540"
+   ],
+   "audio_groups": [],
+   "subtitles": false,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "#EXTM3U",
+    "#EXT-X-VERSION:3",
+    "#EXT-X-INDEPENDENT-SEGMENTS",
+    "#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1781313,AVERAGE-BANDWIDTH=1484428,CODECS=\"avc1.4D401E,mp4a.40.2\",RESO",
+    "stream_02/index.m3u8",
+    "#EXT-X-I-FRAME-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=111332,AVERAGE-BANDWIDTH=92776,CODECS=\"avc1.4D401E,mp4a.40.2\""
+   ]
+  },
+  "streams": [
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 640,
+    "height": 360,
+    "pix_fmt": "yuv420p",
+    "level": 30,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 480,
+    "height": 270,
+    "pix_fmt": "yuv420p",
+    "level": 21,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "level": 31,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   }
+  ]
+ },
+ "PROP- QVC2 (720p)": {
+  "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8",
   "http": 200,
   "redirects": [],
   "final_host": "qvc-amd-live.akamaized.net",
@@ -582,8 +937,8 @@
    }
   ]
  },
- "US - QVC (shopping)": {
-  "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8",
+ "PROP- QVC3 (1080p)": {
+  "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8",
   "http": 200,
   "redirects": [],
   "final_host": "qvc-amd-live.akamaized.net",
@@ -676,5 +1031,402 @@
     "avg_frame_rate": "0/0"
    }
   ]
+ },
+ "PROP- HSN2 (720p)": {
+  "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8",
+  "http": 200,
+  "redirects": [],
+  "final_host": "qvc-amd-live.akamaized.net",
+  "content_type": "application/x-mpegURL",
+  "manifest": {
+   "version": "3",
+   "master": true,
+   "codecs": [
+    "avc1.64001e",
+    "avc1.64001e,mp4a.40.2",
+    "avc1.64001f",
+    "avc1.64001f,mp4a.40.2"
+   ],
+   "resolutions": [
+    "1280x720",
+    "640x360",
+    "960x540"
+   ],
+   "audio_groups": [],
+   "subtitles": true,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "#EXTM3U",
+    "#EXT-X-VERSION:3",
+    "",
+    "",
+    "#EXT-X-STREAM-INF:BANDWIDTH=3575976,CODECS=\"avc1.64001f,mp4a.40.2\",RESOLUTION=1280x720,FRAME-RATE=30.000,CLOSE",
+    "medhigh.m3u8"
+   ]
+  },
+  "streams": [
+   {
+    "codec_name": "h264",
+    "profile": "High",
+    "codec_type": "video",
+    "width": 1280,
+    "height": 720,
+    "pix_fmt": "yuv420p",
+    "level": 31,
+    "avg_frame_rate": "30/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "High",
+    "codec_type": "video",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "level": 31,
+    "avg_frame_rate": "30/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "High",
+    "codec_type": "video",
+    "width": 640,
+    "height": 360,
+    "pix_fmt": "yuv420p",
+    "level": 30,
+    "avg_frame_rate": "30/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   }
+  ]
+ },
+ "PROP- TJC (1080p)": {
+  "url": "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8",
+  "http": 200,
+  "redirects": [],
+  "final_host": "cdn-shop-lc-01.akamaized.net",
+  "content_type": "application/x-mpegURL",
+  "manifest": {
+   "version": "3",
+   "master": true,
+   "codecs": [
+    "avc1.4D4020,mp4a.40.5",
+    "avc1.640028,mp4a.40.5"
+   ],
+   "resolutions": [
+    "1024x576",
+    "1280x720",
+    "1920x1080",
+    "480x270",
+    "640x360",
+    "768x432"
+   ],
+   "audio_groups": [],
+   "subtitles": false,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "#EXTM3U",
+    "#EXT-X-VERSION:3",
+    "#EXT-X-INDEPENDENT-SEGMENTS",
+    "#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=513209,CODECS=\"avc1.4D4020,mp4a.40.5\",RESOLUTION=480x270,FRAME-RATE=2",
+    "01.m3u8",
+    "#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=974013,CODECS=\"avc1.4D4020,mp4a.40.5\",RESOLUTION=640x360,FRAME-RATE=2"
+   ]
+  },
+  "streams": [
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 480,
+    "height": 270,
+    "pix_fmt": "yuv420p",
+    "level": 32,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "HE-AAC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 640,
+    "height": 360,
+    "pix_fmt": "yuv420p",
+    "level": 32,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "HE-AAC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 768,
+    "height": 432,
+    "pix_fmt": "yuv420p",
+    "level": 32,
+    "avg_frame_rate": "25/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "HE-AAC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   }
+  ]
+ },
+ "PROP- Shop LC (1080p)": {
+  "url": "https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/channel(ott)/master.mpd",
+  "http": 200,
+  "redirects": [],
+  "final_host": "cdn-shop-lc-01.akamaized.net",
+  "content_type": "application/dash+xml",
+  "manifest": {
+   "version": null,
+   "master": false,
+   "codecs": [],
+   "resolutions": [],
+   "audio_groups": [],
+   "subtitles": false,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>",
+    "<MPD profiles=\"urn:mpeg:dash:profile:isoff-live:2011\" type=\"dynamic\" availabilityStartTime=\"2026-10-21T04:19:1",
+    "\t<Period start=\"PT0S\" id=\"1\">",
+    "\t\t<AdaptationSet mimeType=\"video/mp4\" startWithSAP=\"1\" segmentAlignment=\"true\" par=\"16:9\">",
+    "\t\t\t<SegmentTemplate timescale=\"10000000\" presentationTimeOffset=\"0\" media=\"$RepresentationID$_Segment-$Time$.m",
+    "\t\t\t\t<SegmentTimeline>"
+   ]
+  },
+  "streams": []
+ },
+ "PROP- Gem Shopping Network (720p)": {
+  "url": "https://amg01460-gemshoppingnetw-gem-ono-x662c.amagi.tv/playlist.m3u8",
+  "http": 200,
+  "redirects": [],
+  "final_host": "amg01460-gemshoppingnetw-gem-ono-x662c.amagi.tv",
+  "content_type": "application/vnd.apple.mpegurl",
+  "manifest": {
+   "version": "3",
+   "master": true,
+   "codecs": [
+    "avc1.4d4028,mp4a.40.2"
+   ],
+   "resolutions": [
+    "1280x720",
+    "1920x1080",
+    "640x360",
+    "848x480"
+   ],
+   "audio_groups": [],
+   "subtitles": false,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "#EXTM3U",
+    "#EXT-X-VERSION:3",
+    "#EXT-X-INDEPENDENT-SEGMENTS",
+    "#EXT-X-STREAM-INF:BANDWIDTH=1513072,AVERAGE-BANDWIDTH=1205600,CODECS=\"avc1.4d4028,mp4a.40.2\",RESOLUTION=640x36",
+    "playlist360p.m3u8",
+    "#EXT-X-STREAM-INF:BANDWIDTH=2955744,AVERAGE-BANDWIDTH=2340800,CODECS=\"avc1.4d4028,mp4a.40.2\",RESOLUTION=848x48"
+   ]
+  },
+  "streams": [
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 640,
+    "height": 360,
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "avg_frame_rate": "30000/1001"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 848,
+    "height": 480,
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "avg_frame_rate": "30000/1001"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   },
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 1280,
+    "height": 720,
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "avg_frame_rate": "30000/1001"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   }
+  ]
+ },
+ "PROP- QVC (Japan) (1080p)": {
+  "url": "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8",
+  "http": 200,
+  "redirects": [],
+  "final_host": "d1flvb4iqlercm.cloudfront.net",
+  "content_type": "binary/octet-stream",
+  "manifest": {
+   "version": "3",
+   "master": false,
+   "codecs": [],
+   "resolutions": [],
+   "audio_groups": [],
+   "subtitles": false,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "#EXTM3U",
+    "#EXT-X-VERSION:3",
+    "#EXT-X-TARGETDURATION:3",
+    "#EXT-X-MEDIA-SEQUENCE:2798573",
+    "#EXT-X-DISCONTINUITY-SEQUENCE:17",
+    "#EXT-X-PROGRAM-DATE-TIME:2026-12-21T23:17:23.711Z"
+   ]
+  },
+  "streams": [
+   {
+    "codec_name": "h264",
+    "profile": "Main",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "avg_frame_rate": "30/1"
+   },
+   {
+    "codec_name": "aac",
+    "profile": "LC",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "avg_frame_rate": "0/0"
+   }
+  ]
+ },
+ "PROP- Fashion Finds (720p)": {
+  "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8",
+  "http": 200,
+  "redirects": [],
+  "final_host": "qvc-amd-live.akamaized.net",
+  "content_type": "application/x-mpegURL",
+  "manifest": {
+   "version": "3",
+   "master": true,
+   "codecs": [
+    "avc1.64001e",
+    "avc1.64001e,mp4a.40.2",
+    "avc1.64001f",
+    "avc1.64001f,mp4a.40.2"
+   ],
+   "resolutions": [
+    "1280x720",
+    "640x360",
+    "960x540"
+   ],
+   "audio_groups": [],
+   "subtitles": true,
+   "fmp4_init": false,
+   "ext_x_define": false,
+   "encrypted": [],
+   "video_range": [],
+   "first_lines": [
+    "#EXTM3U",
+    "#EXT-X-VERSION:3",
+    "",
+    "",
+    "#EXT-X-STREAM-INF:BANDWIDTH=3575976,CODECS=\"avc1.64001f,mp4a.40.2\",RESOLUTION=1280x720,FRAME-RATE=30.000,CLOSE",
+    "medhigh.m3u8"
+   ]
+  },
+  "streams": []
  }
 }
