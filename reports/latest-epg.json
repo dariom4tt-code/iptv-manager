@@ -750,12 +750,6 @@
   ]
  },
  {
-  "title": "CL - Bío Bío TV (news)",
-  "tvg_id": "BioBioTV.cl@SD",
-  "status": "ID_NOT_FOUND",
-  "suggestions": []
- },
- {
   "title": "CO - Noticias RCN (news)",
   "tvg_id": "",
   "status": "NO_TVG_ID"
@@ -1182,12 +1176,6 @@
   "suggestions": []
  },
  {
-  "title": "UK - Teletubbies (cartoni)",
-  "tvg_id": "Teletubbies.uk@SD",
-  "status": "ID_NOT_FOUND",
-  "suggestions": []
- },
- {
   "title": "US - ABC News Live (news)",
   "tvg_id": "ABC.News.Live.us2",
   "status": "EPG_OK",
@@ -1315,14 +1303,6 @@
   "status": "ID_NOT_FOUND",
   "suggestions": [
    "Stories.by.AMC.us2"
-  ]
- },
- {
-  "title": "US - Tastemade (cucina e viaggi)",
-  "tvg_id": "Tastemade.us@US",
-  "status": "ID_NOT_FOUND",
-  "suggestions": [
-   "Tastemade.us2"
   ]
  },
  {
