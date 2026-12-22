@@ -1259,17 +1259,6 @@
    "type": "streams",
    "source": "iptvorg-all",
    "tvg_ids": [
-    "Tastemade.us@US"
-   ],
-   "name": "US - Tastemade (cucina e viaggi)",
-   "group": "Stati Uniti",
-   "hold": true,
-   "priority": true
-  },
-  {
-   "type": "streams",
-   "source": "iptvorg-all",
-   "tvg_ids": [
     "bonappetit.us@SD"
    ],
    "name": "US - Bon Appétit (cucina)",
