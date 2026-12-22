@@ -724,12 +724,6 @@
   "suggestions": []
  },
  {
-  "title": "AR - Canal 26 (news)",
-  "tvg_id": "Canal26.ar@SD",
-  "status": "ID_NOT_FOUND",
-  "suggestions": []
- },
- {
   "title": "AU - ABC News Australia (news)",
   "tvg_id": "ABCNews.au@Sydney",
   "status": "ID_NOT_FOUND",
@@ -748,6 +742,12 @@
   "suggestions": [
    "Tele.Ticino.ch"
   ]
+ },
+ {
+  "title": "CL - Bío Bío TV (news)",
+  "tvg_id": "BioBioTV.cl@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
  },
  {
   "title": "CO - Noticias RCN (news)",
@@ -792,23 +792,18 @@
  },
  {
   "title": "DE - QVC (shopping)",
-  "tvg_id": "QVC.de@SD",
-  "status": "ID_NOT_FOUND",
-  "suggestions": [
-   "QVC.de"
-  ]
+  "tvg_id": "",
+  "status": "NO_TVG_ID"
+ },
+ {
+  "title": "DE - QVC 2 (shopping)",
+  "tvg_id": "",
+  "status": "NO_TVG_ID"
  },
  {
   "title": "DE - QVC Style (shopping)",
-  "tvg_id": "QVCStyle.de@SD",
-  "status": "ID_NOT_FOUND",
-  "suggestions": []
- },
- {
-  "title": "DE - QVC Zwei (shopping)",
-  "tvg_id": "QVCZwei.de@SD",
-  "status": "ID_NOT_FOUND",
-  "suggestions": []
+  "tvg_id": "",
+  "status": "NO_TVG_ID"
  },
  {
   "title": "DE - tagesschau24 (news)",
@@ -1317,6 +1312,12 @@
  {
   "title": "US - Gem Shopping Network (shopping, gioielli)",
   "tvg_id": "GemShoppingNetwork.us@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "US - Hallmark Movies & More (film)",
+  "tvg_id": "HallmarkMoviesMore.us",
   "status": "ID_NOT_FOUND",
   "suggestions": []
  },
