@@ -174,7 +174,7 @@
   "sources": [
    "NANOBUO"
   ],
-  "programmes": 238
+  "programmes": 234
  },
  {
   "title": "29 | LA7 Cinema",
@@ -444,7 +444,7 @@
    "IT1",
    "NANOBUO"
   ],
-  "programmes": 26
+  "programmes": 24
  },
  {
   "title": "69 | Deejay TV",
@@ -724,6 +724,12 @@
   "suggestions": []
  },
  {
+  "title": "AR - Canal 26 (news)",
+  "tvg_id": "Canal26.ar@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
   "title": "AU - ABC News Australia (news)",
   "tvg_id": "ABCNews.au@Sydney",
   "status": "ID_NOT_FOUND",
@@ -744,6 +750,12 @@
   ]
  },
  {
+  "title": "CL - Bío Bío TV (news)",
+  "tvg_id": "BioBioTV.cl@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
   "title": "CO - Noticias RCN (news)",
   "tvg_id": "",
   "status": "NO_TVG_ID"
@@ -760,7 +772,7 @@
   "sources": [
    "DE1"
   ],
-  "programmes": 120
+  "programmes": 96
  },
  {
   "title": "DE - HSE (shopping)",
@@ -834,7 +846,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 57
+  "programmes": 61
  },
  {
   "title": "ES - Canal Sur Andalucía (regionale)",
@@ -843,7 +855,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 28
+  "programmes": 23
  },
  {
   "title": "ES - Clan (cartoni, RTVE)",
@@ -905,7 +917,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 36
+  "programmes": 38
  },
  {
   "title": "ES - La 2 (cultura, RTVE)",
@@ -923,7 +935,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 58
+  "programmes": 60
  },
  {
   "title": "ES - Star TVE (fiction, RTVE)",
@@ -932,7 +944,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 56
+  "programmes": 55
  },
  {
   "title": "ES - Telemadrid (regionale)",
@@ -949,7 +961,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 32
+  "programmes": 34
  },
  {
   "title": "ES - TVE Internacional (generalista)",
@@ -967,7 +979,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 50
+  "programmes": 55
  },
  {
   "title": "FR - France 2 (generalista)",
@@ -986,7 +998,7 @@
   "sources": [
    "FR1"
   ],
-  "programmes": 367
+  "programmes": 366
  },
  {
   "title": "FR - France 5 (generalista, cultura)",
@@ -995,7 +1007,7 @@
   "sources": [
    "FR1"
   ],
-  "programmes": 264
+  "programmes": 272
  },
  {
   "title": "FR - M6 (intrattenimento)",
@@ -1106,7 +1118,7 @@
   "sources": [
    "PE1"
   ],
-  "programmes": 76
+  "programmes": 72
  },
  {
   "title": "PE - Panamericana TV (generalista)",
@@ -1115,7 +1127,7 @@
   "sources": [
    "PE1"
   ],
-  "programmes": 79
+  "programmes": 74
  },
  {
   "title": "UK - BBC Earth (documentari)",
@@ -1217,6 +1229,12 @@
   "suggestions": []
  },
  {
+  "title": "UK - Teletubbies (cartoni)",
+  "tvg_id": "Teletubbies.uk@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
   "title": "UK - TJC (shopping, gioielli)",
   "tvg_id": "TJC.uk@SD",
   "status": "ID_NOT_FOUND",
@@ -1300,6 +1318,12 @@
  {
   "title": "US - Gem Shopping Network (shopping, gioielli)",
   "tvg_id": "GemShoppingNetwork.us@SD",
+  "status": "ID_NOT_FOUND",
+  "suggestions": []
+ },
+ {
+  "title": "US - Hallmark Movies & More (film)",
+  "tvg_id": "HallmarkMoviesMore.us",
   "status": "ID_NOT_FOUND",
   "suggestions": []
  },
