@@ -312,17 +312,6 @@
    "type": "streams",
    "source": "iptvorg-all",
    "tvg_ids": [
-    "HellsKitchen.us@UK"
-   ],
-   "name": "US - Hell's Kitchen (reality cucina)",
-   "group": "Stati Uniti",
-   "hold": true,
-   "priority": true
-  },
-  {
-   "type": "streams",
-   "source": "iptvorg-all",
-   "tvg_ids": [
     "Cops.us@SD"
    ],
    "name": "US - Cops (reality)",
@@ -637,20 +626,6 @@
    "catalog_name": "SonyTv - Baby Shark Tv",
    "name": "SN - Baby Shark",
    "group": "FAST | Cartoni e famiglia"
-  },
-  {
-   "type": "redirector",
-   "source": "wltv-sony",
-   "catalog_name": "SonyTv - Top Gear",
-   "name": "SN - Top Gear",
-   "group": "FAST | Documentari e Top Gear"
-  },
-  {
-   "type": "redirector",
-   "source": "wltv-sony",
-   "catalog_name": "SonyTv - Mayday: Disastro Aereo",
-   "name": "SN - Mayday",
-   "group": "FAST | Documentari e Top Gear"
   },
   {
    "type": "redirector",
@@ -1083,36 +1058,8 @@
   {
    "type": "redirector",
    "source": "wltv-sony",
-   "catalog_name": "SonyTv - Golf Television",
-   "name": "SN - Golf",
-   "group": "FAST | Sport e motori"
-  },
-  {
-   "type": "redirector",
-   "source": "wltv-sony",
-   "catalog_name": "SonyTv - Motoretrò",
-   "name": "SN - Motoretrò",
-   "group": "FAST | Sport e motori"
-  },
-  {
-   "type": "redirector",
-   "source": "wltv-sony",
-   "catalog_name": "SonyTv - Automoto",
-   "name": "SN - Automoto",
-   "group": "FAST | Sport e motori"
-  },
-  {
-   "type": "redirector",
-   "source": "wltv-sony",
    "catalog_name": "SonyTv - Naturetime",
    "name": "SN - Naturetime",
-   "group": "FAST | Documentari e Top Gear"
-  },
-  {
-   "type": "redirector",
-   "source": "wltv-sony",
-   "catalog_name": "SonyTv - Waterbear",
-   "name": "SN - Waterbear",
    "group": "FAST | Documentari e Top Gear"
   },
   {
@@ -1388,15 +1335,6 @@
   {
    "type": "streams",
    "source": "stvp-us",
-   "title_equals": "Price is Right",
-   "name": "US - The Price Is Right (game show)",
-   "group": "Stati Uniti",
-   "hold": true,
-   "priority": true
-  },
-  {
-   "type": "streams",
-   "source": "stvp-us",
    "title_equals": "Dry Bar Comedy",
    "name": "US - Dry Bar Comedy (stand-up)",
    "group": "Stati Uniti",
@@ -1515,22 +1453,42 @@
   },
   {
    "type": "streams",
-   "source": "iptvorg-all",
-   "tvg_ids": [
-    "Juwelo.it@SD"
-   ],
-   "name": "IT - Juwelo (shopping, gioielli)",
-   "group": "Italia (altri)",
-   "hold": true,
-   "priority": false
-  },
-  {
-   "type": "streams",
    "source": "freetv",
    "title_equals": "Donna Shopping Tv",
    "name": "IT - Donna Shopping TV (shopping)",
    "group": "Italia (altri)",
    "hold": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "QVCStyle.de@SD"
+   ],
+   "name": "DE - QVC Style (shopping)",
+   "group": "Germania",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "QVCZwei.de@SD"
+   ],
+   "name": "DE - QVC Zwei (shopping)",
+   "group": "Germania",
+   "hold": true,
+   "priority": true
+  },
+  {
+   "type": "streams",
+   "source": "stvp-es",
+   "title_equals": "Azteca Internacional",
+   "name": "MX - Azteca Internacional (generalista)",
+   "group": "Messico",
+   "hold": true,
+   "priority": true
   }
  ]
 }

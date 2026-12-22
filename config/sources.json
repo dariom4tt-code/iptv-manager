@@ -202,6 +202,12 @@
       "id": "freetv",
       "kind": "streams",
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+    },
+    {
+      "id": "stvp-es",
+      "kind": "streams",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_es.m3u",
+      "note": "Samsung TV Plus Spagna via jmp2.uk/stvp-"
     }
   ]
 }
