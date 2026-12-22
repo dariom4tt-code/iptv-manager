@@ -1440,15 +1440,6 @@
   },
   {
    "type": "streams",
-   "source": "stvp-es",
-   "title_equals": "Azteca Internacional",
-   "name": "MX - Azteca Internacional (generalista)",
-   "group": "Messico",
-   "hold": true,
-   "priority": true
-  },
-  {
-   "type": "streams",
    "source": "iptvorg-all",
    "tvg_ids": [
     "QVCBeauty.uk@SD"
