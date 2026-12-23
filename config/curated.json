@@ -1669,15 +1669,6 @@
    "type": "streams",
    "hold": true,
    "priority": true,
-   "source": "freetv",
-   "title_equals": "Top Calcio 24",
-   "name": "IT - Top Calcio 24 (calcio)",
-   "group": "Italia (sport e altri)"
-  },
-  {
-   "type": "streams",
-   "hold": true,
-   "priority": true,
    "source": "iptvorg-all",
    "tvg_ids": [
     "GemsTV.uk@SD"
@@ -1693,6 +1684,26 @@
    "title_equals": "Jewellery Maker",
    "name": "UK - Jewellery Maker (shopping, gioielli)",
    "group": "Regno Unito"
+  },
+  {
+   "type": "direct",
+   "url": "https://streamcdnr13-9073d16bd4474fe1ab6625d551a686e9.msvdn.net/live/S30879279/dP3fXYZZlNUe/chunklist.m3u8",
+   "name": "IT - Top Calcio 24 (calcio)",
+   "group": "Italia (sport e altri)",
+   "hold": true,
+   "priority": true,
+   "skip_policy": true,
+   "note": "URL letto dal sito mediapason.it (23/12/2026)"
+  },
+  {
+   "type": "direct",
+   "url": "https://streamcdnn2-cb0b3a0b3ff844c895cb6b3b3857d250.msvdn.net/live/S63717959/byRasW9zKG7M/chunklist.m3u8",
+   "name": "IT - Telelombardia (regionale Lombardia)",
+   "group": "Italia (regionali)",
+   "hold": true,
+   "priority": true,
+   "skip_policy": true,
+   "note": "URL letto dal sito mediapason.it (23/12/2026)"
   }
  ]
 }
