@@ -407,10 +407,6 @@
   "url": "https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8",
   "alternatives": 2
  },
- "IT - Top Calcio 24 (calcio)": {
-  "url": "https://sportitaliaamd.akamaized.net/live/Telelombardia/hls/1CCCD0BCA2F9C979BC0632230F8E31EAEA41562B/index.m3u8",
-  "alternatives": 0
- },
  "UK - Gems TV (shopping, gioielli)": {
   "url": "https://lo3.gemporia.com/abrgemporiaukgfx/smil:livestream.smil/playlist.m3u8",
   "alternatives": 2

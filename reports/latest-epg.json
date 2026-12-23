@@ -1046,6 +1046,11 @@
   "suggestions": []
  },
  {
+  "title": "IT - Telelombardia (regionale Lombardia)",
+  "tvg_id": "",
+  "status": "NO_TVG_ID"
+ },
+ {
   "title": "IT - TV Prato (regionale Toscana)",
   "tvg_id": "TVPrato.it@SD",
   "status": "ID_NOT_FOUND",
