@@ -29,6 +29,7 @@
     "Francia",
     "Irlanda",
     "Italia (regionali)",
+    "Italia (sport e altri)",
     "Giappone",
     "Corea del Sud",
     "Malta",
@@ -1643,6 +1644,55 @@
    "priority": true,
    "skip_policy": true,
    "note": "URL letto dal sito qvc.de (oLiveStreams), 22/12/2026"
+  },
+  {
+   "type": "streams",
+   "hold": true,
+   "priority": true,
+   "source": "stvp-it",
+   "title_equals": "Juventus Play",
+   "name": "IT - Juventus Play (Juventus, canale ufficiale)",
+   "group": "Italia (sport e altri)"
+  },
+  {
+   "type": "streams",
+   "hold": true,
+   "priority": true,
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "7Gold.it@SD"
+   ],
+   "name": "IT - 7 Gold (intrattenimento e calcio)",
+   "group": "Italia (sport e altri)"
+  },
+  {
+   "type": "streams",
+   "hold": true,
+   "priority": true,
+   "source": "freetv",
+   "title_equals": "Top Calcio 24",
+   "name": "IT - Top Calcio 24 (calcio)",
+   "group": "Italia (sport e altri)"
+  },
+  {
+   "type": "streams",
+   "hold": true,
+   "priority": true,
+   "source": "iptvorg-all",
+   "tvg_ids": [
+    "GemsTV.uk@SD"
+   ],
+   "name": "UK - Gems TV (shopping, gioielli)",
+   "group": "Regno Unito"
+  },
+  {
+   "type": "streams",
+   "hold": true,
+   "priority": true,
+   "source": "freetv",
+   "title_equals": "Jewellery Maker",
+   "name": "UK - Jewellery Maker (shopping, gioielli)",
+   "group": "Regno Unito"
   }
  ]
 }
