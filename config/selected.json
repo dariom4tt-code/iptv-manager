@@ -107,10 +107,6 @@
   "url": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8",
   "alternatives": 3
  },
- "US - Docurama (documentari)": {
-  "url": "https://docurama-plex-ingest.cinedigm.com/playlist.m3u8",
-  "alternatives": 2
- },
  "UK - History Hit (documentari)": {
   "url": "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
   "alternatives": 2
@@ -317,10 +313,6 @@
  },
  "DE - HSE Trend (shopping)": {
   "url": "https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8",
-  "alternatives": 1
- },
- "DE - 1-2-3.tv (shopping)": {
-  "url": "https://123tv-mx1.flex-cdn.net/index.m3u8",
   "alternatives": 1
  },
  "KR - CJ OnStyle (shopping)": {

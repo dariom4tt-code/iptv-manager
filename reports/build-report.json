@@ -33,7 +33,6 @@
   "US - Tennis Channel (sport)",
   "UK - Teletubbies (cartoni)",
   "US - MeTV Toons (cartoni classici)",
-  "US - Docurama (documentari)",
   "UK - History Hit (documentari)",
   "FR - TF1 (generalista)",
   "FR - France 2 (generalista)",
@@ -129,7 +128,6 @@
   "DE - HSE (shopping)",
   "DE - HSE Extra (shopping)",
   "DE - HSE Trend (shopping)",
-  "DE - 1-2-3.tv (shopping)",
   "KR - CJ OnStyle (shopping)",
   "KR - Lotte Home Shopping (shopping)",
   "KR - GS Shop (shopping)",
@@ -183,7 +181,6 @@
   "US - Tennis Channel (sport)",
   "UK - Teletubbies (cartoni)",
   "US - MeTV Toons (cartoni classici)",
-  "US - Docurama (documentari)",
   "UK - History Hit (documentari)",
   "FR - TF1 (generalista)",
   "FR - France 2 (generalista)",
@@ -237,7 +234,6 @@
   "DE - HSE (shopping)",
   "DE - HSE Extra (shopping)",
   "DE - HSE Trend (shopping)",
-  "DE - 1-2-3.tv (shopping)",
   "KR - CJ OnStyle (shopping)",
   "KR - Lotte Home Shopping (shopping)",
   "KR - GS Shop (shopping)",
@@ -267,10 +263,12 @@
   "US - Baywatch (serie): nessun candidato valido in iptvorg-all",
   "US - Cops (reality): nessun candidato valido in iptvorg-all",
   "CA - Love Nature (documentari): nessun candidato valido in iptvorg-all",
+  "US - Docurama (documentari): nessun candidato valido in iptvorg-all",
   "CL - La Red (generalista): nessun candidato valido in iptvorg-all",
   "SN - Inuyasha: non nel redirector",
   "SN - Soap Latino: non nel redirector",
   "ES - CMM Castilla-La Mancha (regionale): nessun candidato valido in tdt",
+  "DE - 1-2-3.tv (shopping): nessun candidato valido in iptvorg-all",
   "US - Shop LC (shopping): nessun candidato valido in iptvorg-all"
  ],
  "proposed_removal": [],
@@ -397,10 +395,6 @@
   "US - MeTV Toons (cartoni classici)": {
    "url": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8",
    "alternatives": 3
-  },
-  "US - Docurama (documentari)": {
-   "url": "https://docurama-plex-ingest.cinedigm.com/playlist.m3u8",
-   "alternatives": 2
   },
   "UK - History Hit (documentari)": {
    "url": "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
@@ -610,10 +604,6 @@
    "url": "https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8",
    "alternatives": 1
   },
-  "DE - 1-2-3.tv (shopping)": {
-   "url": "https://123tv-mx1.flex-cdn.net/index.m3u8",
-   "alternatives": 1
-  },
   "KR - CJ OnStyle (shopping)": {
    "url": "https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8",
    "alternatives": 1
@@ -809,7 +799,7 @@
   "29 | LA7 Cinema": "RESTRICTED",
   "30 | La 5": "RESTRICTED",
   "31 | Real Time": "STREAM_OK",
-  "32 | QVC": "STREAM_OK",
+  "32 | QVC": "REACHABLE_ONLY",
   "33 | Food Network": "STREAM_OK",
   "34 | Cine34": "RESTRICTED",
   "35 | Focus": "RESTRICTED",
@@ -864,13 +854,12 @@
   "US - Mythbusters (documentari)": "REACHABLE_ONLY",
   "US - Tastemade (cucina e viaggi)": "REACHABLE_ONLY",
   "UK - Top Gear (motori)": "REACHABLE_ONLY",
-  "US - Hallmark Movies & More (film)": "STREAM_OK",
+  "US - Hallmark Movies & More (film)": "REACHABLE_ONLY",
   "UK - GREAT! Movies (film)": "REACHABLE_ONLY",
   "US - beIN SPORTS XTRA (sport)": "STREAM_OK",
   "US - Tennis Channel (sport)": "REACHABLE_ONLY",
-  "UK - Teletubbies (cartoni)": "STREAM_OK",
+  "UK - Teletubbies (cartoni)": "REACHABLE_ONLY",
   "US - MeTV Toons (cartoni classici)": "STREAM_OK",
-  "US - Docurama (documentari)": "UNREACHABLE",
   "UK - History Hit (documentari)": "STREAM_OK",
   "US - QVC (shopping)": "STREAM_OK",
   "US - HSN (shopping)": "STREAM_OK",
@@ -972,7 +961,6 @@
   "DE - HSE (shopping)": "STREAM_OK",
   "DE - HSE Extra (shopping)": "STREAM_OK",
   "DE - HSE Trend (shopping)": "STREAM_OK",
-  "DE - 1-2-3.tv (shopping)": "UNREACHABLE",
   "KR - CJ OnStyle (shopping)": "STREAM_OK",
   "KR - Lotte Home Shopping (shopping)": "STREAM_OK",
   "KR - GS Shop (shopping)": "STREAM_OK",
