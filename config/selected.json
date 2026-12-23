@@ -398,5 +398,25 @@
  "IT - TV Prato (regionale Toscana)": {
   "url": "https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8",
   "alternatives": 0
+ },
+ "IT - Juventus Play (Juventus, canale ufficiale)": {
+  "url": "https://jmp2.uk/stvp-IT3900005MJ",
+  "alternatives": 0
+ },
+ "IT - 7 Gold (intrattenimento e calcio)": {
+  "url": "https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8",
+  "alternatives": 2
+ },
+ "IT - Top Calcio 24 (calcio)": {
+  "url": "https://sportitaliaamd.akamaized.net/live/Telelombardia/hls/1CCCD0BCA2F9C979BC0632230F8E31EAEA41562B/index.m3u8",
+  "alternatives": 0
+ },
+ "UK - Gems TV (shopping, gioielli)": {
+  "url": "https://lo3.gemporia.com/abrgemporiaukgfx/smil:livestream.smil/playlist.m3u8",
+  "alternatives": 2
+ },
+ "UK - Jewellery Maker (shopping, gioielli)": {
+  "url": "https://lo3.gemporia.com/abrjewellerymaker/smil:livestreamFullHD.smil/playlist.m3u8",
+  "alternatives": 0
  }
 }

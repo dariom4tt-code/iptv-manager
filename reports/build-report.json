@@ -151,7 +151,12 @@
   "IT - TV Prato (regionale Toscana)",
   "DE - QVC (shopping)",
   "DE - QVC Style (shopping)",
-  "DE - QVC 2 (shopping)"
+  "DE - QVC 2 (shopping)",
+  "IT - Juventus Play (Juventus, canale ufficiale)",
+  "IT - 7 Gold (intrattenimento e calcio)",
+  "IT - Top Calcio 24 (calcio)",
+  "UK - Gems TV (shopping, gioielli)",
+  "UK - Jewellery Maker (shopping, gioielli)"
  ],
  "held": [
   "ES - DW Español (news)",
@@ -257,7 +262,12 @@
   "IT - TV Prato (regionale Toscana)",
   "DE - QVC (shopping)",
   "DE - QVC Style (shopping)",
-  "DE - QVC 2 (shopping)"
+  "DE - QVC 2 (shopping)",
+  "IT - Juventus Play (Juventus, canale ufficiale)",
+  "IT - 7 Gold (intrattenimento e calcio)",
+  "IT - Top Calcio 24 (calcio)",
+  "UK - Gems TV (shopping, gioielli)",
+  "UK - Jewellery Maker (shopping, gioielli)"
  ],
  "not_found": [
   "US - Baywatch (serie): nessun candidato valido in iptvorg-all",
@@ -687,6 +697,26 @@
   "IT - TV Prato (regionale Toscana)": {
    "url": "https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8",
    "alternatives": 0
+  },
+  "IT - Juventus Play (Juventus, canale ufficiale)": {
+   "url": "https://jmp2.uk/stvp-IT3900005MJ",
+   "alternatives": 0
+  },
+  "IT - 7 Gold (intrattenimento e calcio)": {
+   "url": "https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8",
+   "alternatives": 2
+  },
+  "IT - Top Calcio 24 (calcio)": {
+   "url": "https://sportitaliaamd.akamaized.net/live/Telelombardia/hls/1CCCD0BCA2F9C979BC0632230F8E31EAEA41562B/index.m3u8",
+   "alternatives": 0
+  },
+  "UK - Gems TV (shopping, gioielli)": {
+   "url": "https://lo3.gemporia.com/abrgemporiaukgfx/smil:livestream.smil/playlist.m3u8",
+   "alternatives": 2
+  },
+  "UK - Jewellery Maker (shopping, gioielli)": {
+   "url": "https://lo3.gemporia.com/abrjewellerymaker/smil:livestreamFullHD.smil/playlist.m3u8",
+   "alternatives": 0
   }
  },
  "dropped_from_prod": [
@@ -901,7 +931,7 @@
   "MX - Azteca Uno +1 (generalista)": "STREAM_OK",
   "AR - Canal 26 (news)": "STREAM_OK",
   "AR - TyC Sports (sport)": "REACHABLE_ONLY",
-  "CL - Bío Bío TV (news)": "STREAM_OK",
+  "CL - Bío Bío TV (news)": "REACHABLE_ONLY",
   "US - NBC San Francisco KNTV (network)": "STREAM_OK",
   "US - NBC Chicago WMAQ (network)": "STREAM_OK",
   "US - NBC Dallas KXAS (network)": "STREAM_OK",
@@ -924,7 +954,7 @@
   "SN - Yu-Gi-Oh!": "REACHABLE_ONLY",
   "SN - Elisa di Rivombrosa": "REACHABLE_ONLY",
   "SN - Hercules": "REACHABLE_ONLY",
-  "SN - Xena": "REACHABLE_ONLY",
+  "SN - Xena": "STREAM_OK",
   "SN - Quantum Leap": "REACHABLE_ONLY",
   "SN - Storie Criminali": "REACHABLE_ONLY",
   "SN - Soap Turco": "STREAM_OK",
@@ -984,7 +1014,12 @@
   "IT - TV Prato (regionale Toscana)": "STREAM_OK",
   "DE - QVC (shopping)": "REACHABLE_ONLY",
   "DE - QVC Style (shopping)": "STREAM_OK",
-  "DE - QVC 2 (shopping)": "STREAM_OK"
+  "DE - QVC 2 (shopping)": "STREAM_OK",
+  "IT - Juventus Play (Juventus, canale ufficiale)": "REACHABLE_ONLY",
+  "IT - 7 Gold (intrattenimento e calcio)": "STREAM_OK",
+  "IT - Top Calcio 24 (calcio)": "RESTRICTED",
+  "UK - Gems TV (shopping, gioielli)": "STREAM_OK",
+  "UK - Jewellery Maker (shopping, gioielli)": "STREAM_OK"
  },
  "source_errors": {},
  "warnings": [
@@ -993,6 +1028,7 @@
   "tvg-id vuoto (nessuna EPG): DE - QVC (shopping)",
   "tvg-id vuoto (nessuna EPG): DE - QVC 2 (shopping)",
   "tvg-id vuoto (nessuna EPG): DE - QVC Style (shopping)",
+  "tvg-id vuoto (nessuna EPG): IT - Top Calcio 24 (calcio)",
   "tvg-id vuoto (nessuna EPG): MX - Canal 6 Multimedios (intrattenimento)",
   "tvg-id vuoto (nessuna EPG): PE - Exitosa Noticias (news)",
   "tvg-id vuoto (nessuna EPG): US - BUZZR (game show)",
