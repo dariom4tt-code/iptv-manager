@@ -107,8 +107,13 @@ def build(production_text: str, sources: dict, prev_selected: dict | None = None
     out: list[m3u.Channel] = []
     rep = {"epg_fixed": [], "new": [], "held": [], "not_found": [], "proposed_removal": [], "excluded": [], "selected": {}, "dropped_from_prod": []}
 
-    for c in prod.channels:  # Italia: fedele alla produzione
+    ov_path = ROOT / "config" / "italy_overrides.json"
+    overrides = json.loads(ov_path.read_text(encoding="utf-8"))["overrides"] if ov_path.exists() else {}
+    for c in prod.channels:  # Italia: fedele alla produzione (salvo sostituzioni manuali in italy_overrides.json)
         if c.chno is not None and c.chno < 100:
+            if c.title in overrides:
+                rep.setdefault("italy_overrides", []).append(c.title)
+                c = m3u.Channel(dict(c.attrs), c.title, overrides[c.title]["url"], c.extra, c.section)
             fix = fixes["fixes"].get(c.attrs.get("tvg-name", ""))
             if fix and fix != c.tvg_id:
                 rep["epg_fixed"].append(f"{c.title}: {c.tvg_id} -> {fix}")

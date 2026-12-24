@@ -1,0 +1,12 @@
+{
+  "_note": "Sostituzioni manuali degli URL dei canali italiani storici (LCN<100). 'reserve' = URL precedenti, tenuti come riserva.",
+  "overrides": {
+    "32 | QVC": {
+      "url": "https://qvcit-live5.akamaized.net/hls/live/20001203/livestreamqvcit01cln/1/720p.m3u8",
+      "reserve": [
+        "https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8"
+      ],
+      "source": "sito qvc.it, indicato dall'utente il 24/12/2026"
+    }
+  }
+}
