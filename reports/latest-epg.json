@@ -174,7 +174,7 @@
   "sources": [
    "NANOBUO"
   ],
-  "programmes": 236
+  "programmes": 238
  },
  {
   "title": "29 | LA7 Cinema",
@@ -764,7 +764,7 @@
   "sources": [
    "DE1"
   ],
-  "programmes": 115
+  "programmes": 97
  },
  {
   "title": "DE - HSE (shopping)",
@@ -838,7 +838,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 53
+  "programmes": 57
  },
  {
   "title": "ES - Canal Sur Andalucía (regionale)",
@@ -847,7 +847,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 24
+  "programmes": 25
  },
  {
   "title": "ES - Clan (cartoni, RTVE)",
@@ -909,7 +909,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 40
+  "programmes": 36
  },
  {
   "title": "ES - La 2 (cultura, RTVE)",
@@ -927,7 +927,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 61
+  "programmes": 59
  },
  {
   "title": "ES - Star TVE (fiction, RTVE)",
@@ -936,7 +936,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 55
+  "programmes": 54
  },
  {
   "title": "ES - Telemadrid (regionale)",
@@ -953,7 +953,7 @@
   "sources": [
    "TDT_EPG"
   ],
-  "programmes": 34
+  "programmes": 33
  },
  {
   "title": "ES - TVE Internacional (generalista)",
@@ -990,7 +990,7 @@
   "sources": [
    "FR1"
   ],
-  "programmes": 371
+  "programmes": 368
  },
  {
   "title": "FR - France 5 (generalista, cultura)",
@@ -999,7 +999,7 @@
   "sources": [
    "FR1"
   ],
-  "programmes": 267
+  "programmes": 265
  },
  {
   "title": "FR - M6 (intrattenimento)",
@@ -1069,7 +1069,7 @@
   "sources": [
    "MJH_SAMSUNG_IT"
   ],
-  "programmes": 9
+  "programmes": 7
  },
  {
   "title": "IT - Top Calcio 24 (calcio)",
@@ -1135,7 +1135,7 @@
   "sources": [
    "PE1"
   ],
-  "programmes": 68
+  "programmes": 65
  },
  {
   "title": "PE - Panamericana TV (generalista)",
@@ -1144,7 +1144,7 @@
   "sources": [
    "PE1"
   ],
-  "programmes": 70
+  "programmes": 67
  },
  {
   "title": "UK - BBC Earth (documentari)",
