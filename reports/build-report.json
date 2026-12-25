@@ -871,7 +871,7 @@
   "PE - Latina Televisión (generalista)": "STREAM_OK",
   "PE - Panamericana TV (generalista)": "STREAM_OK",
   "UK - BBC News (news)": "STREAM_OK",
-  "US - CNN International (news)": "STREAM_OK",
+  "US - CNN International (news)": "REACHABLE_ONLY",
   "US - Bloomberg (news, economia)": "STREAM_OK",
   "DE - DW English (news)": "REACHABLE_ONLY",
   "US - ABC News Live (news)": "STREAM_OK",
