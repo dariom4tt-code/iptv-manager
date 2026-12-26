@@ -36,7 +36,6 @@
   "UK - History Hit (documentari)",
   "FR - TF1 (generalista)",
   "FR - France 2 (generalista)",
-  "FR - M6 (intrattenimento)",
   "FR - RTS Info (news)",
   "DE - Das Erste (generalista)",
   "DE - ZDF (generalista)",
@@ -133,7 +132,6 @@
   "KR - GS Shop (shopping)",
   "KR - Hyundai Home Shopping (shopping)",
   "IT - Casa Italia 53 (shopping)",
-  "IT - Donna Shopping TV (shopping)",
   "UK - QVC Beauty (shopping)",
   "UK - QVC Extra (shopping)",
   "UK - QVC Style (shopping)",
@@ -152,10 +150,8 @@
   "DE - QVC (shopping)",
   "DE - QVC Style (shopping)",
   "DE - QVC 2 (shopping)",
-  "IT - Juventus Play (Juventus, canale ufficiale)",
   "IT - 7 Gold (intrattenimento e calcio)",
   "UK - Gems TV (shopping, gioielli)",
-  "UK - Jewellery Maker (shopping, gioielli)",
   "IT - Top Calcio 24 (calcio)",
   "IT - Telelombardia (regionale Lombardia)"
  ],
@@ -190,7 +186,6 @@
   "UK - History Hit (documentari)",
   "FR - TF1 (generalista)",
   "FR - France 2 (generalista)",
-  "FR - M6 (intrattenimento)",
   "FR - RTS Info (news)",
   "DE - Das Erste (generalista)",
   "DE - ZDF (generalista)",
@@ -245,7 +240,6 @@
   "KR - GS Shop (shopping)",
   "KR - Hyundai Home Shopping (shopping)",
   "IT - Casa Italia 53 (shopping)",
-  "IT - Donna Shopping TV (shopping)",
   "UK - QVC Beauty (shopping)",
   "UK - QVC Extra (shopping)",
   "UK - QVC Style (shopping)",
@@ -264,10 +258,8 @@
   "DE - QVC (shopping)",
   "DE - QVC Style (shopping)",
   "DE - QVC 2 (shopping)",
-  "IT - Juventus Play (Juventus, canale ufficiale)",
   "IT - 7 Gold (intrattenimento e calcio)",
   "UK - Gems TV (shopping, gioielli)",
-  "UK - Jewellery Maker (shopping, gioielli)",
   "IT - Top Calcio 24 (calcio)",
   "IT - Telelombardia (regionale Lombardia)"
  ],
@@ -276,12 +268,16 @@
   "US - Cops (reality): nessun candidato valido in iptvorg-all",
   "CA - Love Nature (documentari): nessun candidato valido in iptvorg-all",
   "US - Docurama (documentari): nessun candidato valido in iptvorg-all",
+  "FR - M6 (intrattenimento): nessun candidato valido in iptvorg-all",
   "CL - La Red (generalista): nessun candidato valido in iptvorg-all",
   "SN - Inuyasha: non nel redirector",
   "SN - Soap Latino: non nel redirector",
   "ES - CMM Castilla-La Mancha (regionale): nessun candidato valido in tdt",
   "DE - 1-2-3.tv (shopping): nessun candidato valido in iptvorg-all",
-  "US - Shop LC (shopping): nessun candidato valido in iptvorg-all"
+  "IT - Donna Shopping TV (shopping): nessun candidato valido in freetv",
+  "US - Shop LC (shopping): nessun candidato valido in iptvorg-all",
+  "IT - Juventus Play (Juventus, canale ufficiale): nessun candidato valido in stvp-it",
+  "UK - Jewellery Maker (shopping, gioielli): nessun candidato valido in freetv"
  ],
  "proposed_removal": [],
  "excluded": [
@@ -293,6 +289,8 @@
   "CA - Love Nature (documentari): https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8... (Pluto (audio non funziona sul Samsung))",
   "CA - Love Nature (documentari): https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8... (Pluto (audio non funziona sul Samsung))",
   "CA - Love Nature (documentari): https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8... (Pluto (audio non funziona sul Samsung))",
+  "FR - M6 (intrattenimento): http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/... (non https)",
+  "FR - M6 (intrattenimento): http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/... (non https)",
   "CL - La Red (generalista): http://186.33.57.100:8000/play/a2sz/index.m3u8... (non https)",
   "CL - La Red (generalista): http://186.33.57.100:8000/play/a2sz/index.m3u8... (non https)",
   "US - Shop LC (shopping): https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/... (non HLS)",
@@ -313,7 +311,7 @@
    "alternatives": 2
   },
   "ES - Euronews Español (news)": {
-   "url": "https://iptv.bitred.cl/euronews/index.m3u8",
+   "url": "https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8",
    "alternatives": 1
   },
   "ES - CNN en Español (news)": {
@@ -419,10 +417,6 @@
   "FR - France 2 (generalista)": {
    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8",
    "alternatives": 0
-  },
-  "FR - M6 (intrattenimento)": {
-   "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
-   "alternatives": 1
   },
   "FR - RTS Info (news)": {
    "url": "https://rtsinfo-d.akamaized.net/out/v1/2b7ae2e1ba3f43c6aba15bced153baf5/index.m3u8",
@@ -636,10 +630,6 @@
    "url": "https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8",
    "alternatives": 1
   },
-  "IT - Donna Shopping TV (shopping)": {
-   "url": "https://5f22d76e220e1.streamlock.net/fascinotv/fascinotv/playlist.m3u8",
-   "alternatives": 0
-  },
   "UK - QVC Beauty (shopping)": {
    "url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qby/master.m3u8",
    "alternatives": 2
@@ -700,10 +690,6 @@
    "url": "https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8",
    "alternatives": 0
   },
-  "IT - Juventus Play (Juventus, canale ufficiale)": {
-   "url": "https://jmp2.uk/stvp-IT3900005MJ",
-   "alternatives": 0
-  },
   "IT - 7 Gold (intrattenimento e calcio)": {
    "url": "https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8",
    "alternatives": 2
@@ -711,10 +697,6 @@
   "UK - Gems TV (shopping, gioielli)": {
    "url": "https://lo3.gemporia.com/abrgemporiaukgfx/smil:livestream.smil/playlist.m3u8",
    "alternatives": 2
-  },
-  "UK - Jewellery Maker (shopping, gioielli)": {
-   "url": "https://lo3.gemporia.com/abrjewellerymaker/smil:livestreamFullHD.smil/playlist.m3u8",
-   "alternatives": 0
   }
  },
  "dropped_from_prod": [
@@ -871,7 +853,7 @@
   "PE - Latina Televisión (generalista)": "STREAM_OK",
   "PE - Panamericana TV (generalista)": "STREAM_OK",
   "UK - BBC News (news)": "STREAM_OK",
-  "US - CNN International (news)": "REACHABLE_ONLY",
+  "US - CNN International (news)": "STREAM_OK",
   "US - Bloomberg (news, economia)": "STREAM_OK",
   "DE - DW English (news)": "REACHABLE_ONLY",
   "US - ABC News Live (news)": "STREAM_OK",
@@ -898,7 +880,6 @@
   "FR - France 5 (generalista, cultura)": "STREAM_OK",
   "FR - TF1 (generalista)": "STREAM_OK",
   "FR - France 2 (generalista)": "STREAM_OK",
-  "FR - M6 (intrattenimento)": "STREAM_OK",
   "FR - France 24 Français (news)": "STREAM_OK",
   "FR - RTS Info (news)": "RESTRICTED",
   "DE - Das Erste (generalista)": "STREAM_OK",
@@ -962,7 +943,7 @@
   "SN - Naturetime": "REACHABLE_ONLY",
   "SN - Failarmy": "STREAM_OK",
   "SN - People Are Awesome": "STREAM_OK",
-  "SN - Hot Ones": "REACHABLE_ONLY",
+  "SN - Hot Ones": "STREAM_OK",
   "SN - The Pet Collective": "STREAM_OK",
   "SN - Smile": "STREAM_OK",
   "SN - Filmrise Sci-Fi": "REACHABLE_ONLY",
@@ -997,7 +978,6 @@
   "KR - GS Shop (shopping)": "STREAM_OK",
   "KR - Hyundai Home Shopping (shopping)": "STREAM_OK",
   "IT - Casa Italia 53 (shopping)": "REACHABLE_ONLY",
-  "IT - Donna Shopping TV (shopping)": "UNREACHABLE",
   "UK - QVC Beauty (shopping)": "STREAM_OK",
   "UK - QVC Extra (shopping)": "STREAM_OK",
   "UK - QVC Style (shopping)": "STREAM_OK",
@@ -1016,14 +996,16 @@
   "DE - QVC (shopping)": "REACHABLE_ONLY",
   "DE - QVC Style (shopping)": "STREAM_OK",
   "DE - QVC 2 (shopping)": "STREAM_OK",
-  "IT - Juventus Play (Juventus, canale ufficiale)": "REACHABLE_ONLY",
   "IT - 7 Gold (intrattenimento e calcio)": "STREAM_OK",
   "UK - Gems TV (shopping, gioielli)": "STREAM_OK",
-  "UK - Jewellery Maker (shopping, gioielli)": "STREAM_OK",
   "IT - Top Calcio 24 (calcio)": "STREAM_OK",
   "IT - Telelombardia (regionale Lombardia)": "STREAM_OK"
  },
- "source_errors": {},
+ "source_errors": {
+  "nanobuo-it": "HTTPError: HTTP Error 503: Backend.max_conn reached",
+  "freetv": "HTTPError: HTTP Error 503: Backend.max_conn reached",
+  "stvp-it": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+ },
  "warnings": [
   "tvg-id vuoto (nessuna EPG): CO - Noticias RCN (news)",
   "tvg-id vuoto (nessuna EPG): CO - Señal Colombia (cultura)",
