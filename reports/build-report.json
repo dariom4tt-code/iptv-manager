@@ -24,7 +24,6 @@
   "AU - ABC News Australia (news)",
   "UK - GB News (news)",
   "UK - BBC One (generalista)",
-  "UK - BBC Two (generalista)",
   "UK - Channel 4 (generalista)",
   "US - Mythbusters (documentari)",
   "US - Tastemade (cucina e viaggi)",
@@ -36,6 +35,7 @@
   "UK - History Hit (documentari)",
   "FR - TF1 (generalista)",
   "FR - France 2 (generalista)",
+  "FR - M6 (intrattenimento)",
   "FR - RTS Info (news)",
   "DE - Das Erste (generalista)",
   "DE - ZDF (generalista)",
@@ -123,7 +123,6 @@
   "UK - BBC Food (cucina)",
   "UK - BBC Home & Garden (lifestyle)",
   "UK - TalkTV (news e dibattiti)",
-  "US - Dry Bar Comedy (stand-up)",
   "DE - HSE (shopping)",
   "DE - HSE Extra (shopping)",
   "DE - HSE Trend (shopping)",
@@ -176,7 +175,6 @@
   "AU - ABC News Australia (news)",
   "UK - GB News (news)",
   "UK - BBC One (generalista)",
-  "UK - BBC Two (generalista)",
   "UK - Channel 4 (generalista)",
   "US - Mythbusters (documentari)",
   "US - Tastemade (cucina e viaggi)",
@@ -189,6 +187,7 @@
   "UK - History Hit (documentari)",
   "FR - TF1 (generalista)",
   "FR - France 2 (generalista)",
+  "FR - M6 (intrattenimento)",
   "FR - RTS Info (news)",
   "DE - Das Erste (generalista)",
   "DE - ZDF (generalista)",
@@ -234,7 +233,6 @@
   "UK - BBC Food (cucina)",
   "UK - BBC Home & Garden (lifestyle)",
   "UK - TalkTV (news e dibattiti)",
-  "US - Dry Bar Comedy (stand-up)",
   "DE - HSE (shopping)",
   "DE - HSE Extra (shopping)",
   "DE - HSE Trend (shopping)",
@@ -270,20 +268,23 @@
   "IT - Telelombardia (regionale Lombardia)"
  ],
  "not_found": [
+  "UK - BBC Two (generalista): nessun candidato valido in iptvorg-all",
   "US - Baywatch (serie): nessun candidato valido in iptvorg-all",
   "US - Cops (reality): nessun candidato valido in iptvorg-all",
   "CA - Love Nature (documentari): nessun candidato valido in iptvorg-all",
   "US - Docurama (documentari): nessun candidato valido in iptvorg-all",
-  "FR - M6 (intrattenimento): nessun candidato valido in iptvorg-all",
   "CL - La Red (generalista): nessun candidato valido in iptvorg-all",
   "SN - Inuyasha: non nel redirector",
   "SN - Soap Latino: non nel redirector",
   "ES - CMM Castilla-La Mancha (regionale): nessun candidato valido in tdt",
+  "US - Dry Bar Comedy (stand-up): nessun candidato valido in stvp-us",
   "DE - 1-2-3.tv (shopping): nessun candidato valido in iptvorg-all",
   "US - Shop LC (shopping): nessun candidato valido in iptvorg-all"
  ],
  "proposed_removal": [],
  "excluded": [
+  "UK - BBC Two (generalista): http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8... (non https)",
+  "UK - BBC Two (generalista): http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8... (non https)",
   "US - Baywatch (serie): https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8... (Pluto (audio non funziona sul Samsung))",
   "US - Baywatch (serie): https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8... (Pluto (audio non funziona sul Samsung))",
   "US - Cops (reality): https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8... (Pluto (audio non funziona sul Samsung))",
@@ -292,8 +293,6 @@
   "CA - Love Nature (documentari): https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8... (Pluto (audio non funziona sul Samsung))",
   "CA - Love Nature (documentari): https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8... (Pluto (audio non funziona sul Samsung))",
   "CA - Love Nature (documentari): https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8... (Pluto (audio non funziona sul Samsung))",
-  "FR - M6 (intrattenimento): http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/... (non https)",
-  "FR - M6 (intrattenimento): http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/... (non https)",
   "CL - La Red (generalista): http://186.33.57.100:8000/play/a2sz/index.m3u8... (non https)",
   "CL - La Red (generalista): http://186.33.57.100:8000/play/a2sz/index.m3u8... (non https)",
   "US - Shop LC (shopping): https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/... (non HLS)",
@@ -373,10 +372,6 @@
    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8",
    "alternatives": 1
   },
-  "UK - BBC Two (generalista)": {
-   "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8",
-   "alternatives": 1
-  },
   "UK - Channel 4 (generalista)": {
    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8",
    "alternatives": 1
@@ -420,6 +415,10 @@
   "FR - France 2 (generalista)": {
    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8",
    "alternatives": 0
+  },
+  "FR - M6 (intrattenimento)": {
+   "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+   "alternatives": 1
   },
   "FR - RTS Info (news)": {
    "url": "https://rtsinfo-d.akamaized.net/out/v1/2b7ae2e1ba3f43c6aba15bced153baf5/index.m3u8",
@@ -596,10 +595,6 @@
   "UK - TalkTV (news e dibattiti)": {
    "url": "https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8",
    "alternatives": 1
-  },
-  "US - Dry Bar Comedy (stand-up)": {
-   "url": "https://jmp2.uk/stvp-USAJ30000039U",
-   "alternatives": 0
   },
   "DE - HSE (shopping)": {
    "url": "https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8",
@@ -877,7 +872,6 @@
   "AU - ABC News Australia (news)": "STREAM_OK",
   "UK - GB News (news)": "REACHABLE_ONLY",
   "UK - BBC One (generalista)": "STREAM_OK",
-  "UK - BBC Two (generalista)": "STREAM_OK",
   "UK - Channel 4 (generalista)": "STREAM_OK",
   "US - Mythbusters (documentari)": "REACHABLE_ONLY",
   "US - Tastemade (cucina e viaggi)": "REACHABLE_ONLY",
@@ -895,6 +889,7 @@
   "FR - France 5 (generalista, cultura)": "STREAM_OK",
   "FR - TF1 (generalista)": "STREAM_OK",
   "FR - France 2 (generalista)": "STREAM_OK",
+  "FR - M6 (intrattenimento)": "STREAM_OK",
   "FR - France 24 Français (news)": "STREAM_OK",
   "FR - RTS Info (news)": "RESTRICTED",
   "DE - Das Erste (generalista)": "STREAM_OK",
@@ -928,7 +923,7 @@
   "MX - Azteca Uno +1 (generalista)": "STREAM_OK",
   "AR - Canal 26 (news)": "STREAM_OK",
   "AR - TyC Sports (sport)": "REACHABLE_ONLY",
-  "CL - Bío Bío TV (news)": "STREAM_OK",
+  "CL - Bío Bío TV (news)": "REACHABLE_ONLY",
   "US - NBC San Francisco KNTV (network)": "STREAM_OK",
   "US - NBC Chicago WMAQ (network)": "STREAM_OK",
   "US - NBC Dallas KXAS (network)": "STREAM_OK",
@@ -984,7 +979,6 @@
   "UK - BBC Food (cucina)": "STREAM_OK",
   "UK - BBC Home & Garden (lifestyle)": "STREAM_OK",
   "UK - TalkTV (news e dibattiti)": "STREAM_OK",
-  "US - Dry Bar Comedy (stand-up)": "STREAM_OK",
   "DE - HSE (shopping)": "STREAM_OK",
   "DE - HSE Extra (shopping)": "STREAM_OK",
   "DE - HSE Trend (shopping)": "STREAM_OK",
@@ -1019,7 +1013,9 @@
   "IT - Top Calcio 24 (calcio)": "STREAM_OK",
   "IT - Telelombardia (regionale Lombardia)": "STREAM_OK"
  },
- "source_errors": {},
+ "source_errors": {
+  "stvp-us": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+ },
  "warnings": [
   "tvg-id vuoto (nessuna EPG): CO - Noticias RCN (news)",
   "tvg-id vuoto (nessuna EPG): CO - Señal Colombia (cultura)",

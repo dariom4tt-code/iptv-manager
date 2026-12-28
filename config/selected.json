@@ -71,10 +71,6 @@
   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8",
   "alternatives": 1
  },
- "UK - BBC Two (generalista)": {
-  "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8",
-  "alternatives": 1
- },
  "UK - Channel 4 (generalista)": {
   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8",
   "alternatives": 1
@@ -118,6 +114,10 @@
  "FR - France 2 (generalista)": {
   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8",
   "alternatives": 0
+ },
+ "FR - M6 (intrattenimento)": {
+  "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+  "alternatives": 1
  },
  "FR - RTS Info (news)": {
   "url": "https://rtsinfo-d.akamaized.net/out/v1/2b7ae2e1ba3f43c6aba15bced153baf5/index.m3u8",
@@ -294,10 +294,6 @@
  "UK - TalkTV (news e dibattiti)": {
   "url": "https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8",
   "alternatives": 1
- },
- "US - Dry Bar Comedy (stand-up)": {
-  "url": "https://jmp2.uk/stvp-USAJ30000039U",
-  "alternatives": 0
  },
  "DE - HSE (shopping)": {
   "url": "https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8",
