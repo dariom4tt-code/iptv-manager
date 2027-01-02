@@ -91,9 +91,9 @@
   "BBCEarth.uk@US",
   "BBCFood.us@SD",
   "BBCHomeGarden.us@SD",
-  "BioBioTV.cl@SD",
   "CBCNewsNetwork.ca@SD",
   "CJOnStyle.kr@SD",
+  "CNNInternational.us@Europe",
   "CNNenEspanol.us@SD",
   "Canal26.ar@SD",
   "Canale21.it",
@@ -183,7 +183,6 @@
   "TG4.ie@SD",
   "TJC.uk@SD",
   "TVE.Internacional.fr",
-  "TVPrato.it@SD",
   "TalkTV.uk@SD",
   "Tastemade.us@US",
   "TeleTicino.ch@SD",
@@ -195,7 +194,6 @@
   "ZDF.de@HD",
   "beINSPORTSXTRA.us@SD",
   "beINSPORTSXTRAenEspanol.us@SD",
-  "bonappetit.us@SD",
-  "tagesschau24.de@SD"
+  "bonappetit.us@SD"
  ]
 }
